@@ -4,7 +4,7 @@ schnitt.json[n] = {"dauer":s,"clips":[{"src","in","bis","tempo","x","zoom","push
 import sys,json,subprocess as sp,pathlib,re
 from concurrent.futures import ThreadPoolExecutor
 H=pathlib.Path(__file__).parent;n,W,OUT=sys.argv[1],pathlib.Path(sys.argv[2]),sys.argv[3]
-E=json.loads((H/'schnitt.json').read_text())[n];tmp=W/f'seg{n}';tmp.mkdir(exist_ok=True);FPS=30
+E=json.loads((H/'schnitt.json').read_text())[n];tmp=W/f'seg{n}';tmp.mkdir(exist_ok=True);FPS=30;MARKE='@psklartext'
 GRADE="eq=contrast=1.14:saturation=.82:brightness=-.01:gamma=1.0,colorbalance=rs=-.05:bs=.07:rh=.06:bh=-.05"
 cuts=[0]+[round(c['bis']*FPS) for c in E['clips']]
 def seg(i):
@@ -37,6 +37,7 @@ for a,b,s in json.loads((W/'vo'/f'v{n}.json').read_text()):
         d=(b-a)*(len(' '.join(q))+2)/tot;hit=any(re.sub(r'\W','',z.lower()) in KEY for z in q);txt=' '.join(q).upper();fs=min(190 if hit else 160,int(1600/max(6,len(txt))))
         col=r'\c&H3DC2FF&' if hit else r'\c&HFFFFFF&'
         ev.append(f"Dialogue: 0,{ts(t)},{ts(t+d+(.12 if i==len(g)-1 else 0))},K,,0,0,0,,{{\\pos(504,{430 if E.get('oben',[99,99])[0]<=t<E.get('oben',[99,99])[1] else 1090})\\fs{fs}{col}\\fscx82\\fscy82\\t(0,90,\\fscx104\\fscy104)\\t(90,160,\\fscx100\\fscy100)}}{txt}");t+=d
+ev.append(f"Dialogue: 2,{ts(0)},{ts(cuts[-1]/FPS)},K,,0,0,0,,{{\\pos(504,1228)\\fs50\\fsp1\\bord2\\shad1\\alpha&H60&}}{MARKE}")
 for a,b,o,m in E.get('titel',[]):
     ev.append(f"Dialogue: 1,{ts(a)},{ts(b)},K,,0,0,0,,{{\\pos(504,860)\\fs92\\c&H3DC2FF&\\fsp14\\fad(120,160)}}{o}")
     ev.append(f"Dialogue: 1,{ts(a+.18)},{ts(b)},K,,0,0,0,,{{\\pos(504,1000)\\fs{min(230,int(1650/len(m)))}\\fad(60,160)\\fscx135\\fscy135\\t(0,180,\\fscx100\\fscy100)\\t(180,3400,\\fscx106\\fscy106)}}{m}")
