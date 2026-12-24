@@ -1,0 +1,69 @@
+# {x} = nouveau plan, {.y} = repère dans le plan. N narrateur, V Voss, G Nana, C le manteau, B Brick, I Iffy
+== 1
+N: [tense] {open}Eleven nights without sleep. Two train carriages are hanging off a broken bridge. A hundred and forty people are inside. And the only thing holding them up, {.you}is you.
+N: {eye}The train is not your problem. You can hold the train. Your problem, is your left eye. {.close}It's closing.
+N: And if you fall asleep, {.drop}you lose everything. And so do they.
+N: {rewind}[calm] Eleven nights earlier, you are the weakest person you know. {pickle}You just lost a fight. {.jar}Against a jar of pickles.
+N: {store}You work the night shift, at a mattress store. Which is funny, because you haven't slept well in years. {gym}Across the street there's a gym, and in that gym, there's Brick. Brick once used you, {.towel}as a towel.
+N: {nana}The only person on your side is Nana. She knitted your hat. She calls every Sunday, and she always ends the same way.
+G: {.ask}Did you sleep, sweetheart?
+N: {.lie}You always lie.
+N: {box}[curious] Then one night, a package is waiting at your door. No name. No stamp. {.clock}Inside, an old alarm clock, with no snooze button. And a note.
+N: {note}Every night you don't sleep, you get twice as strong. {.lose}Fall asleep, and you lose it all. {.tiny}There's a third line, in tiny letters. You don't read it. Nobody ever reads it.
+N: {shelf}You laugh. You put the clock on the shelf. And that night, {.tick}you can't sleep.
+== 2
+N: {n1}Night one. One hundred kilos. You go to open the front door. {.rip}The door comes with you. {.look}You look at the door. You look at your hand. {.pick}You look at the pickles. {.pop}Pop.
+N: {n2}Night two. Two hundred kilos. You lift the fridge with one arm, to look for a sock. {drunk}But there's a price. After twenty-four hours awake, your brain works like you're drunk. That's real science. {.toast}You put your phone in the toaster, and you try to call work, {.bread}with a slice of bread.
+N: {n3}Night three. Four hundred kilos. Brick is waiting outside the store.
+B: {.hey}Hey, towel! Carry my bag!
+N: {bag}You carry his bag. {.bench}You carry his bench. {.brick}Then, you carry Brick. {.throw}Eleven metres. {.bin}Into a dumpster.
+N: {viral}Somebody films it. By morning, three million people know your face. They call you, the man who never sleeps.
+N: {n4}Night four. Eight hundred kilos. A rope snaps, and a grand piano drops, towards a crowded sidewalk. {.catch}You catch it. With your coffee in the other hand. {crowd}The crowd goes crazy. For the first time in your life, people move out of your way, because they respect you.
+N: {phone}[soft] Your phone is ringing. It's Sunday. It's Nana. {.who}You stare at the name, and you think: who is Nana? {.fade}That's the second price. Your brain files your memories while you sleep. And you're not filing anything anymore.
+== 3
+N: {n5}[mysterious] Night five. One thousand six hundred kilos. That's a car. You park it, by hand. {coat}And that night, the coat in your hallway starts talking.
+C: {.talk}You look terrible.
+N: {.know}Coats don't talk. You know that. But after days without sleep, the brain starts to dream, with the eyes open.
+C: {.warn}Somebody's watching you, pal.
+N: {rain}You turn around. Outside, in the rain, a black car. And a man who never blinks.
+N: {voss}His name is Victor Voss. He sells the most popular energy drink on Earth.
+V: {.offer}You're wasting your gift on pianos. Come and work for me. Stay awake, forever.
+N: {tower}He gives you a tower, a cape, and a fridge that never ends. And every few hours, somebody checks the same thing. Not your heart. Not your brain. {.check}Just one question. How strong are you now?
+N: {n7}[excited] Night seven. Six tonnes. You carry an elephant back to the zoo. {n8}Night eight. Twelve tonnes. You pull a city bus out of a river. {n9}Night nine. Twenty-five tonnes. You sneeze, {.sneeze}and a wall falls down.
+N: {billboard}You are on every billboard. You are the strongest human being who ever lived. {mirror}[sad] And you can't remember your own address.
+N: {cry}You cry at a yogurt commercial. {.scream}You scream at a door, because without sleep, your brain's alarm center can react sixty percent harder.
+N: {micro}And now your brain starts to cheat. It shuts off for a few seconds at a time, {.off}with your eyes wide open. It's called a microsleep. {.flick}Each time, your strength flickers. And each time, it takes a little longer to come back.
+== 4
+N: {n10}[mysterious] Night ten. Fifty-one tonnes. You get lost in the tower, looking for the toilet. And you open {.wrong}the wrong door.
+N: {clocks}Clocks. Hundreds of them. The same clock as yours. And under every clock, a photo. {photos}A boxer. A soldier. A nurse. {.cross}All of them, crossed out.
+C: {.read}Read the note, pal. The third line.
+N: {third}You pull out the note. Your eyes won't focus. So you read it, one word at a time. {.line}Everything you carry, is delivered, to whoever holds the key.
+N: {key}And you remember the little silver key, around Victor Voss's neck. {truth}The strength never disappears. When you fall asleep, it goes to him. {.pig}You're not his hero. You're his piggy bank. He doesn't want you awake forever. He wants you full. {.sleep}And then, he wants you to sleep.
+N: {boom}[tense] And that's when you hear the explosion.
+N: {n11}Night eleven. One hundred and two tonnes. The bridge is broken, and a train is sliding over the edge. {jump}You jump across half the city. {grab}You grab the last carriage. {.hold}And it stops.
+N: {math}Two carriages. Fifty tonnes each. That's one hundred. You can hold one hundred and two. {.hours}And you haven't slept, in two hundred and sixty-four hours.
+N: {steps}Then you hear footsteps. Slow ones.
+V: {.slow}Beautiful. Eleven nights. Nobody ever made it to eleven.
+N: {pillow}He's carrying a pillow. And a music box.
+V: {.cant}You can't hit me. You'd need your hands. So just, close your eyes, Iffy.
+N: {lull}[soft] The music starts. Your left eye closes. {.slip}The train drops one metre. People scream. Your right eye starts to close. {black}And then, from the last window, you hear a voice.
+== 5
+G: {hat}That's my hat!
+N: {nanaw}An old lady is leaning out of the train. You don't know her name. You don't know her face. But somehow, you know exactly what she's going to say.
+G: {.ask2}Did you sleep, sweetheart?
+N: {mem}[emotional] And everything comes back. The Sundays. The soup. The hat. She got on this train, because you stopped answering the phone.
+N: {wake}[intense] Your eyes open. {pull}And you pull. {.one}One carriage. {.two}Two. {safe}A hundred and forty people walk out, onto solid ground. Nana is the last one.
+N: {face}But Voss isn't angry. He's smiling. He holds up the key.
+V: {.so}So what? You have to sleep sometime. And then, it's all mine.
+N: {think}And he's right. You can't stay awake forever. Nobody can. {note2}But this time, you read the whole note. {.every}Everything you carry is delivered. Not just the strength. {.smile}Everything.
+I: {bye}Good night.
+N: {sleep}[soft] And for the first time in eleven nights, you lie down, on purpose. {.zz}And you sleep.
+N: {deliver}[intense] The strength leaves you. A hundred and two tonnes of it. It hits Victor Voss like lightning. {.lift}He lifts a train carriage, with one finger. He laughs. {tired}And then, the rest arrives. Two hundred and sixty-four hours. Eleven nights, in one second. {.fall}He's asleep, before he hits the ground.
+N: {dust}And if you fall asleep, you lose it all. {.crack}The key cracks. {.stop}And all across the city, every clock stops.
+== 6
+N: {fourteen}[calm] You sleep for fourteen hours. That part is real, too. In nineteen sixty-four, a teenager named Randy Gardner stayed awake for eleven days. Then he slept for about fourteen hours. No powers. {.bad}Just a very bad idea. So please, don't try it.
+N: {morning}You wake up weak. Fifty kilos. Maybe forty-nine. {.jar2}You can't open the pickles. {nanajar}Nana can. {.pop2}Pop.
+G: {.ask3}Did you sleep, sweetheart?
+N: {.yes}And for once, you don't have to lie.
+N: {door2}[mysterious] But somewhere tonight, at another door, there's a package. No name. No stamp. {.yours}Look closely. That's your door.
+N: {cta}[confident] So tell me. Would you open it? Write sleep, or stay awake, in the comments. {.sub}And subscribe, because next time, Iffy makes an even worse decision.
