@@ -1,0 +1,494 @@
+{
+ "1": {
+  "key": [
+   "laufen",
+   "nicht",
+   "kaltes",
+   "metall",
+   "verboten",
+   "30",
+   "stvo",
+   "80",
+   "frei",
+   "losfahren",
+   "fahren",
+   "80",
+   "30",
+   "§30",
+   "80"
+  ],
+  "ersetzen": {
+   "Paragraf dreißig, Straßenverkehrsordnung.": "§ 30 StVO.",
+   "achtzig Euro": "80 €"
+  },
+  "clips": [
+   {
+    "src": "snowair.webm",
+    "in": 9.6,
+    "bis": 1.46
+   },
+   {
+    "src": "aston.webm",
+    "in": 40.5,
+    "bis": 2.9,
+    "x": 0.38
+   },
+   {
+    "src": "snowair.webm",
+    "in": 2.3,
+    "bis": 4.4,
+    "x": 0.54,
+    "push": -0.08
+   },
+   {
+    "src": "snowcar.webm",
+    "in": 108,
+    "bis": 5.65,
+    "tempo": 2,
+    "x": 0.5
+   },
+   {
+    "src": "aston.webm",
+    "in": 573,
+    "bis": 6.65,
+    "x": 0.42,
+    "flash": 1
+   },
+   {
+    "src": "snowcar.webm",
+    "in": 8,
+    "bis": 8,
+    "tempo": 6
+   },
+   {
+    "src": "snowair.webm",
+    "in": 36.5,
+    "bis": 9.35,
+    "x": 0.5
+   },
+   {
+    "src": "mg.webm",
+    "in": 48,
+    "bis": 10.35,
+    "x": 0.75
+   },
+   {
+    "src": "mg.webm",
+    "in": 126,
+    "bis": 11.75,
+    "x": 0.55,
+    "push": 0.14
+   },
+   {
+    "src": "night.webm",
+    "in": 13,
+    "bis": 12.97,
+    "x": 0.42,
+    "flash": 1
+   },
+   {
+    "src": "night.webm",
+    "in": 101,
+    "bis": 14.3,
+    "x": 0.55
+   },
+   {
+    "src": "dusk.webm",
+    "in": 2,
+    "bis": 15.72,
+    "tempo": 1.5,
+    "x": 0.62
+   },
+   {
+    "src": "snow2.webm",
+    "in": 37,
+    "bis": 17.45,
+    "x": 0.5,
+    "tempo": 1.3
+   },
+   {
+    "src": "snowcar.webm",
+    "in": 150,
+    "bis": 18.87,
+    "tempo": 5,
+    "x": 0.55
+   },
+   {
+    "src": "snowair.webm",
+    "in": 13.5,
+    "bis": 19.7,
+    "flash": 1
+   },
+   {
+    "src": "aston.webm",
+    "in": 159,
+    "bis": 21.2,
+    "x": 0.42
+   },
+   {
+    "src": "snowair.webm",
+    "in": 40.5,
+    "bis": 22.62
+   },
+   {
+    "src": "snowair.webm",
+    "in": 26.8,
+    "bis": 24.3,
+    "push": 0.15,
+    "x": 0.53
+   }
+  ],
+  "sfx": [
+   [
+    "anlassen.wav",
+    0.5,
+    -15
+   ],
+   [
+    "wusch.wav",
+    5.3,
+    -10
+   ],
+   [
+    "wusch.wav",
+    11.4,
+    -10
+   ],
+   [
+    "wusch.wav",
+    18.5,
+    -10
+   ],
+   [
+    "zug.wav",
+    18.9,
+    -17
+   ]
+  ]
+ },
+ "2": {
+  "key": [
+   "stahl",
+   "ps",
+   "straße",
+   "flächen",
+   "hand",
+   "ein-euro-münze",
+   "eineuromünze",
+   "goldenen",
+   "rand",
+   "ende",
+   "16",
+   "4",
+   "heute",
+   "regen",
+   "16mm",
+   "4mm",
+   "1euro",
+   "münze"
+  ],
+  "oben": [
+   7.45,
+   12.35
+  ],
+  "ersetzen": {
+   "eins Komma sechs Millimeter": "1,6 mm",
+   "vier.": "4 mm.",
+   "Ein-Euro-Münze": "1-Euro- Münze"
+  },
+  "clips": [
+   {
+    "src": "fos.webm",
+    "in": 156.5,
+    "bis": 1.53,
+    "x": 0.45
+   },
+   {
+    "src": "fos.webm",
+    "in": 703.5,
+    "bis": 2.64,
+    "x": 0.4
+   },
+   {
+    "src": "aston.webm",
+    "in": 207,
+    "bis": 4.45,
+    "x": 0.42,
+    "tempo": 1.5
+   },
+   {
+    "src": "mg.webm",
+    "in": 68,
+    "bis": 5.48,
+    "x": 0.5,
+    "flash": 1
+   },
+   {
+    "src": "mg.webm",
+    "in": 126.5,
+    "bis": 6.5,
+    "x": 0.5,
+    "push": -0.1
+   },
+   {
+    "src": "fos.webm",
+    "in": 173.5,
+    "bis": 7.45,
+    "x": 0.75
+   },
+   {
+    "src": "muenze.mp4",
+    "in": 0,
+    "bis": 10.5,
+    "push": 0,
+    "grade": "null"
+   },
+   {
+    "src": "muenze.mp4",
+    "in": 4.1,
+    "bis": 12.35,
+    "push": 0.05,
+    "grade": "null"
+   },
+   {
+    "src": "rain7.webm",
+    "in": 3.5,
+    "bis": 13.3,
+    "x": 0.33,
+    "flash": 1
+   },
+   {
+    "src": "rain7.webm",
+    "in": 8.5,
+    "bis": 14.2,
+    "x": 0.38
+   },
+   {
+    "src": "mg.webm",
+    "in": 106.5,
+    "bis": 15.5,
+    "x": 0.85
+   },
+   {
+    "src": "mg.webm",
+    "in": 126.3,
+    "bis": 16.79,
+    "x": 0.42,
+    "push": 0.16
+   },
+   {
+    "src": "snowair.webm",
+    "in": 13.8,
+    "bis": 18.45,
+    "flash": 1
+   },
+   {
+    "src": "fos.webm",
+    "in": 670.5,
+    "bis": 19.5,
+    "x": 0.45
+   },
+   {
+    "src": "rain7.webm",
+    "in": 0.2,
+    "bis": 21.2,
+    "x": 0.25,
+    "push": 0.12
+   }
+  ],
+  "sfx": [
+   [
+    "zug.wav",
+    0,
+    -19
+   ],
+   [
+    "wusch.wav",
+    4.1,
+    -10
+   ],
+   [
+    "wusch.wav",
+    7.1,
+    -12
+   ],
+   [
+    "wusch.wav",
+    12,
+    -10
+   ],
+   [
+    "wusch.wav",
+    16.45,
+    -10
+   ]
+  ]
+ },
+ "3": {
+  "key": [
+   "autobahn",
+   "tempolimit",
+   "traum",
+   "haken",
+   "130",
+   "richtgeschwindigkeit",
+   "erlaubt",
+   "kracht",
+   "mithaften",
+   "andere",
+   "freiheit",
+   "verantwortung",
+   "130kmh",
+   "richt",
+   "geschwindigkeit"
+  ],
+  "ersetzen": {
+   "Hundertdreißig.": "130 km/h.",
+   "Richtgeschwindigkeit": "Richt- geschwindigkeit"
+  },
+  "clips": [
+   {
+    "src": "kiir.webm",
+    "in": 9,
+    "bis": 1.05,
+    "x": 0.6
+   },
+   {
+    "src": "night.webm",
+    "in": 13,
+    "bis": 1.7,
+    "x": 0.42
+   },
+   {
+    "src": "aston.webm",
+    "in": 100,
+    "bis": 2.55,
+    "x": 0.42,
+    "tempo": 1.5
+   },
+   {
+    "src": "aston.webm",
+    "in": 572.5,
+    "bis": 3.8,
+    "x": 0.42,
+    "flash": 1
+   },
+   {
+    "src": "aston.webm",
+    "in": 5,
+    "bis": 5.4,
+    "x": 0.6
+   },
+   {
+    "src": "dusk.webm",
+    "in": 8,
+    "bis": 6.4,
+    "x": 0.62,
+    "tempo": 2
+   },
+   {
+    "src": "night.webm",
+    "in": 128,
+    "bis": 7.35,
+    "x": 0.4
+   },
+   {
+    "src": "aston.webm",
+    "in": 645,
+    "bis": 8.55,
+    "x": 0.5,
+    "push": 0.12,
+    "flash": 1
+   },
+   {
+    "src": "aston.webm",
+    "in": 478.8,
+    "bis": 10.4,
+    "x": 0.62
+   },
+   {
+    "src": "aston.webm",
+    "in": 290,
+    "bis": 11.5,
+    "x": 0.42,
+    "tempo": 2
+   },
+   {
+    "src": "aston.webm",
+    "in": 443.5,
+    "bis": 12.6,
+    "x": 0.6
+   },
+   {
+    "src": "rain7.webm",
+    "in": 8.5,
+    "bis": 13.6,
+    "x": 0.38,
+    "flash": 1
+   },
+   {
+    "src": "night.webm",
+    "in": 155,
+    "bis": 14.75,
+    "x": 0.45
+   },
+   {
+    "src": "kiir.webm",
+    "in": 3.2,
+    "bis": 15.9,
+    "x": 0.55
+   },
+   {
+    "src": "aston.webm",
+    "in": 526.5,
+    "bis": 16.95,
+    "x": 0.6
+   },
+   {
+    "src": "aston.webm",
+    "in": 17,
+    "bis": 18.55,
+    "x": 0.5
+   },
+   {
+    "src": "aston.webm",
+    "in": 569,
+    "bis": 20.15,
+    "x": 0.42,
+    "push": 0.18
+   }
+  ],
+  "sfx": [
+   [
+    "zug.wav",
+    0,
+    -14
+   ],
+   [
+    "wusch.wav",
+    2.2,
+    -10
+   ],
+   [
+    "wusch.wav",
+    7,
+    -10
+   ],
+   [
+    "zug.wav",
+    10.3,
+    -15
+   ],
+   [
+    "wusch.wav",
+    12.25,
+    -9
+   ],
+   [
+    "zug.wav",
+    17,
+    -16
+   ]
+  ]
+ }
+}

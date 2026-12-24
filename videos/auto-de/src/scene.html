@@ -132,6 +132,7 @@ function v3(t){drive(t);
  lines(t,16.6,99,290,[['Wie schnell',104,w],['fährst du?',114,am,.15]]);
  if(t<16.6&&!(t>3.2&&t<6.6)){g.fillStyle=w;g.textAlign='left';g.textBaseline='alphabetic';g.shadowColor='rgba(0,0,0,.8)';g.shadowBlur=16;g.font='700 84px IB';g.letterSpacing='-3px';const s=String(Math.round(V[3].v(t)));g.fillText(s,120,1236);const m=g.measureText(s).width;g.letterSpacing='0px';g.font='700 36px IB';g.fillText('km/h',132+m,1236);g.shadowBlur=0}}
 let gr=[];
+window.muenze=t=>{g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;tyre(t);return c.toDataURL('image/jpeg',.93)};
 window.frame=t=>{g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;({1:v1,2:v2,3:v3})[ID](t);
  let q=g.createRadialGradient(540,960,600,540,960,1250);q.addColorStop(0,'rgba(0,0,0,0)');q.addColorStop(1,'rgba(0,0,0,.6)');g.fillStyle=q;g.fillRect(0,0,W,HT);
  if(!gr.length)for(let k=0;k<4;k++){const n=document.createElement('canvas');n.width=n.height=256;const x=n.getContext('2d'),d=x.createImageData(256,256);for(let i=0;i<65536;i++){const v=rnd(i+k*70000)*255;d.data[i*4]=d.data[i*4+1]=d.data[i*4+2]=v;d.data[i*4+3]=16}x.putImageData(d,0,0);gr.push(n)}
