@@ -34,7 +34,7 @@ for a,b,s in json.loads((W/'vo'/f'v{n}.json').read_text()):
         cur.append(q)
     g.append(cur);tot=sum(len(' '.join(q))+2 for q in g);t=a
     for i,q in enumerate(g):
-        d=(b-a)*(len(' '.join(q))+2)/tot;hit=any(re.sub(r'\W','',z.lower()) in KEY for z in q);txt=' '.join(q).upper();fs=min(150 if hit else 124,int(1090/max(6,len(txt))))
+        d=(b-a)*(len(' '.join(q))+2)/tot;hit=any(re.sub(r'\W','',z.lower()) in KEY for z in q);txt=' '.join(q).upper();fs=min(190 if hit else 160,int(1600/max(6,len(txt))))
         col=r'\c&H3DC2FF&' if hit else r'\c&HFFFFFF&'
         ev.append(f"Dialogue: 0,{ts(t)},{ts(t+d+(.12 if i==len(g)-1 else 0))},K,,0,0,0,,{{\\pos(504,{430 if E.get('oben',[99,99])[0]<=t<E.get('oben',[99,99])[1] else 1090})\\fs{fs}{col}\\fscx82\\fscy82\\t(0,90,\\fscx104\\fscy104)\\t(90,160,\\fscx100\\fscy100)}}{txt}");t+=d
 (tmp/'u.ass').write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\nStyle: K,Inter,104,&H00FFFFFF,&H00FFFFFF,&H00101010,&H90000000,-1,0,0,0,100,100,-2,0,1,5,3,5,0,0,0,1\n[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"+'\n'.join(ev))
