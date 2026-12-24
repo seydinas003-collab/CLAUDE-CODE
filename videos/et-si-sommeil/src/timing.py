@@ -7,12 +7,25 @@ RAW={
 # phrase (index) -> repère ; les deux langues ont le même découpage sauf mention
 N={'en':"hook d1 easy snacks drunk nodrop d2 eyes blurry d3 nausea memory fridge d4 snap toaster alarm d5 see coat wave d8 cheat off d11 stand talk nobody crazy real randy hours school bed slept decades years guin danger phone gobed because".split()}
 N['de']=N['en'][:24]+['wide']+N['en'][24:]
+# CTA enregistré à part, inséré dans le silence avant « So put the phone down » : (coupe, durée insérée)
+CUT={'en':(72.02,4.6),'de':(71.5,5.5)}
+CTA={'en':"What .08|should .24|Iffy .48|survive .64|next? 1.04 1.6;Tell 1.84|me 2|in 2.14|the 2.18|comments 2.24 2.8;and 2.82|follow 2.88|so 3.36|you 3.44|don't 3.52|miss 3.76|it 3.92 4.3",
+'de':"Was .08|soll .32|Iffy .48|als .72|Nächstes .88|überleben? 1.28 1.9;Schreib's 2.08|in 2.4|die 2.48|Kommentare 2.56 3.25;und 3.36|folg 3.52|mir 3.84|damit 4|du 4.24|es 4.32|nicht 4.48|verpasst 4.64 5.3"}
 out={}
 for l,r in RAW.items():
     ph=[]
     for s in r.split(';'):
         w=[x.split(' ') for x in s.strip().split('|')];end=float(w[-1][2])
         ws=[[a[0],float(a[1]),float(w[i+1][1]) if i+1<len(w) else end] for i,a in enumerate(w)];ph.append(ws)
+    cut,ins=CUT[l]
+    ph=[[[w,a+ins,b+ins] if a>cut else [w,a,b] for w,a,b in p] for p in ph]
+    cta=[]
+    for q in CTA[l].split(';'):
+        w=[x.split(' ') for x in q.split('|')];end=float(w[-1][2])
+        cta.append([[a[0],cut+float(a[1]),cut+(float(w[i+1][1]) if i+1<len(w) else end)] for i,a in enumerate(w)])
+    k=N[l].index('phone')
+    if 'cta' not in N[l]:N[l][k:k]=['cta','comment','follow']
+    ph[k:k]=cta
     assert len(ph)==len(N[l]),(l,len(ph),len(N[l]))
     caps=[]
     for p in ph:
@@ -21,6 +34,6 @@ for l,r in RAW.items():
             if cur and (len(' '.join(x[0] for x in cur)+' '+w[0])>15 or len(cur)>=3):caps.append(cur);cur=[]
             cur.append(w)
         caps.append(cur)
-    out[l]={'b':{k:p[0][1] for k,p in zip(N[l],ph)},'caps':caps,'dur':{'en':75.1,'de':74.45}[l]}
+    out[l]={'b':{k:p[0][1] for k,p in zip(N[l],ph)},'caps':caps,'dur':round({'en':75.1,'de':74.45}[l]+ins,2),'cut':cut,'ins':ins}
     out[l]['b']['hook']=0
 (H/'timing.js').write_text('const TIMING='+json.dumps(out,ensure_ascii=False)+';if(typeof module!=="undefined")module.exports=TIMING;')

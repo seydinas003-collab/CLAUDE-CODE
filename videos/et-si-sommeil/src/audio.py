@@ -36,7 +36,7 @@ if True: # nappe inquiétante
     a,b=B['d5'],B['crazy'];tt=T(b-a);e=np.minimum(1,tt/2)*np.minimum(1,(b-a-tt)/.3);put(mus,sum(np.sin(2*np.pi*f*tt+.6*np.sin(tt*3)) for f in(82.4,87.3,123.5))*e,a,.10)
 P=lambda s,k,g,o=0:put(fx,s,(B[k] if isinstance(k,str) else k)+o,g)
 for k in B:
-    if k in('d1','drunk','nodrop','d2','d3','memory','fridge','d4','alarm','d5','d8','d11','crazy','randy','school','bed','decades','guin','phone','gobed','because'):P(whoosh(),k,.5,-.17)
+    if k in('d1','drunk','nodrop','d2','d3','memory','fridge','d4','alarm','d5','d8','d11','crazy','randy','school','bed','decades','guin','cta','phone','gobed','because'):P(whoosh(),k,.5,-.17)
 for k in('d1','d2','d3','d4','d5','d8','d11'):P(thud(),k,1.0);P(bell(880,.7),k,.16,.03)
 for j in range(11):put(fx,tick(1500+j*130),.25+j/11*(B['d1']*.62-.25),.5)
 P(bell(1318,1),B['d1']*.62,.4);P(thud(),B['d1']*.62,1)
@@ -59,9 +59,12 @@ P(thud(),'bed',1.1,1.0);P(bell(1318,.9),'slept',.3,1.25)
 bl=T(.55);P(np.tanh(2*sum(np.sin(2*np.pi*330*h*bl+2*np.sin(2*np.pi*11*bl))/h for h in(1,2,3)))*np.sin(np.pi*bl/.55),'decades',.14,.75)
 for j in range(8):P(whoosh(.12),'years',.35,j*.08)
 P(thud(),'danger',1.6,.13);P(hp(nz(.12),900)*np.exp(-T(.12)*30),'danger',.5,.13);P(pop(),'phone',.5);P(thud(),'phone',.6,.85);P(bell(1046,1.2),'gobed',.2,.1)
+P(pop(),'comment',.6,.1);P(bell(1318,.8),'comment',.25,.15);P(tick(1800),'follow',.8,.45);P(pop(),'follow',.6,.47)
+for j,f in enumerate((784,988,1318)):P(bell(f,.8),'follow',.25,.5+j*.08)
+G={'en':(7.5,7.2),'de':(1.4,-.7)}[l] # voix ramenées à -18 LUFS
 def save(p,x,pk):
     x=x[:N]/np.abs(x[:N]).max()*pk;w=wave.open(p,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((x*32767).astype('<i2').tobytes());w.close()
 save(out+'.m.wav',np.tanh(mus*.6),.8);save(out+'.f.wav',np.tanh(fx*.8),.85)
-sp.run(['ffmpeg','-v','error','-y','-i',str(H.parent/'audio'/f'{l}.mp3'),'-i',out+'.m.wav','-i',out+'.f.wav','-filter_complex',
-f"[0:a]aresample=44100,aformat=channel_layouts=mono,highpass=f=75,equalizer=f=3500:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=2,apad,atrim=0:{dur},asplit=3[v][s1][s2];[1:a]volume=-15dB[m];[m][s1]sidechaincompress=threshold=0.04:ratio=4:attack=10:release=250[md];[2:a]volume=-9dB[f];[f][s2]sidechaincompress=threshold=0.08:ratio=2:attack=5:release=120[fd];[v][md][fd]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100,aformat=channel_layouts=stereo,afade=t=out:st={dur-.12}:d=0.12[a]",'-map','[a]','-t',str(dur),out],check=True)
+sp.run(['ffmpeg','-v','error','-y','-i',str(H.parent/'audio'/f'{l}.mp3'),'-i',out+'.m.wav','-i',out+'.f.wav','-i',str(H.parent/'audio'/f'cta-{l}.mp3'),'-filter_complex',
+f"[0:a]aresample=44100,aformat=channel_layouts=mono,volume={G[0]}dB,asplit[a0][a1];[a0]atrim=0:{D['cut']}[h];[a1]atrim=start={D['cut']},asetpts=PTS-STARTPTS[q];[3:a]aresample=44100,aformat=channel_layouts=mono,volume={G[1]}dB,apad,atrim=0:{D['ins']}[ct];[h][ct][q]concat=n=3:v=0:a=1,aformat=channel_layouts=mono,highpass=f=75,equalizer=f=3500:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=2,apad,atrim=0:{dur},asplit=3[v][s1][s2];[1:a]volume=-15dB[m];[m][s1]sidechaincompress=threshold=0.04:ratio=4:attack=10:release=250[md];[2:a]volume=-9dB[f];[f][s2]sidechaincompress=threshold=0.08:ratio=2:attack=5:release=120[fd];[v][md][fd]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100,aformat=channel_layouts=stereo,afade=t=out:st={dur-.12}:d=0.12[a]",'-map','[a]','-t',str(dur),out],check=True)
 for q in('.m.wav','.f.wav'):pathlib.Path(out+q).unlink()

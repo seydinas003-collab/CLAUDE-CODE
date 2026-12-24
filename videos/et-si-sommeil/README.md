@@ -2,6 +2,8 @@
 Vidéos verticales 1080x1920, 30 i/s, animation 2D stickman entièrement dessinée par code (canvas).
 
 - `video-en.mp4` (voix Fish Audio « Ethan »), `video-de.mp4` (voix Fish Audio « Leon »), modèle s3-pro
+- CTA (commentaire + abonnement) inséré avant la fin : `audio/cta-*.mp3`, scène `cta`
+- Compte : filigrane @iffystix, personnage « Iffy »
 - `src/timing.py` : textes et minutage mot à mot -> `timing.js`
 - `src/draw.js` : trait, personnage articulé, visage ; `src/scenes.js` : scènes, sous-titres, filigrane
 - `src/audio.py en|de sortie.wav` : musique et bruitages synthétiques + mixage
