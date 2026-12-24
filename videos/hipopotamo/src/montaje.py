@@ -1,11 +1,11 @@
-"""python3 montaje.py carpeta_clips salida.mp4 : planos reales (Wikimedia Commons) + voz + subtítulos, sellos, música y efectos originales."""
+"""python3 montaje.py carpeta_clips salida.mp4 [@cuenta] : planos reales (Wikimedia Commons) + voz + subtítulos, sellos, música y efectos originales."""
 import sys,subprocess as sp,pathlib,wave,tempfile,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
 from palabras import G
 from planos import P,LUZ
 H=pathlib.Path(__file__).parent;CL,OUT=sys.argv[1:3];W,HT,FPS,DUR=1080,1920,30,68.4
-MARCA='@psklartext'
+MARCA=sys.argv[3] if len(sys.argv)>3 else '@expedientesalvaje'
 # sellos: inicio, fin, texto, color, y
 S=[(.1,1.6,'SE BUSCA',(255,60,50),330),(3.28,4.7,'500 AL AÑO',(255,60,50),330),(10.72,12.3,'2 TONELADAS',(255,170,40),330),(15.89,17.3,'50 CM',(255,225,40),330),(17.73,19.2,'150°',(255,225,40),330),
 (20.53,21.6,'VEGETARIANO',(110,255,90),330),(22.0,23.5,'40 KILOS',(110,255,90),330),(28.29,30,'30 KM/H',(255,225,40),330),(34.0,34.7,'¿NADAR? NO',(90,230,255),330),(39.96,41.1,'Zzz...',(90,230,255),330),(42.76,44.05,'¿SANGRE?',(255,60,50),330),
