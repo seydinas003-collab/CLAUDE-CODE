@@ -2,7 +2,7 @@
 import sherpa_onnx as s, soundfile as sf, numpy as np, json, sys, re, difflib, unicodedata, os
 L,MD=sys.argv[1],sys.argv[2]; H=os.path.dirname(os.path.abspath(__file__))
 D=MD+'/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/'; M=MD+'/sherpa-onnx-nemo-parakeet-tdt-0.6b-v3-int8/'
-SP={'fr':.98,'de':.98}[L]; SID=3; GAP=.17
+SP={'fr':.98,'de':.98}[L]; SID=7; GAP=.17
 tts=s.OfflineTts(s.OfflineTtsConfig(model=s.OfflineTtsModelConfig(supertonic=s.OfflineTtsSupertonicModelConfig(*[D+x for x in('duration_predictor.int8.onnx','text_encoder.int8.onnx','vector_estimator.int8.onnx','vocoder.int8.onnx','tts.json','unicode_indexer.bin','voice.bin')]),num_threads=2)))
 rec=s.OfflineRecognizer.from_transducer(M+'encoder.int8.onnx',M+'decoder.int8.onnx',M+'joiner.int8.onnx',M+'tokens.txt',model_type='nemo_transducer',num_threads=2)
 norm=lambda w:re.sub(r'\W','',''.join(c for c in unicodedata.normalize('NFD',w.lower()) if not unicodedata.combining(c)))
