@@ -3,7 +3,7 @@ import sys,subprocess as sp,pathlib,wave,tempfile,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
 from palabras import G
-from planos import P
+from planos import P,LUZ
 H=pathlib.Path(__file__).parent;CL,OUT=sys.argv[1:3];W,HT,FPS,DUR=1080,1920,30,68.4
 MARCA='@psklartext'
 # sellos: inicio, fin, texto, color, y
@@ -16,7 +16,7 @@ def shot(a):
     i,d=a;t0,c,ss,x0,x1,yc,z,v=P[i];n=round((P[i+1][0] if i+1<len(P) else DUR)*FPS)-round(t0*FPS);D=n/FPS;f=next(pathlib.Path(CL).glob(c+'.*'));w0,h0=dims(f)
     h=int(h0/z)//2*2;w=min(w0,int(h*9/16))//2*2;x=f"clip(({x0}+({x1}-{x0})*min(t/{D},1))*{w0}-{w/2},0,{w0-w})";y=int(min(max(yc*h0-h/2,0),h0-h))
     k=.05 if i%2 else -.05;zz=f"(1.06+{k}*(on/{n}-.5))"
-    vf=f"setpts=(PTS-STARTPTS)/{v},fps=30,crop={w}:{h}:'{x}':{y},scale=1296:2304:flags=lanczos,zoompan=z='{zz}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d=1:s={W}x{HT}:fps=30,unsharp=5:5:0.7,eq=contrast=1.08:saturation=1.18,vignette=PI/8,setsar=1,tpad=stop_mode=clone:stop_duration=3,format=yuv420p"
+    vf=f"setpts=(PTS-STARTPTS)/{v},fps=30,crop={w}:{h}:'{x}':{y},scale=1296:2304:flags=lanczos,zoompan=z='{zz}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d=1:s={W}x{HT}:fps=30,unsharp=5:5:0.7,eq=contrast=1.08:saturation=1.18:gamma={LUZ.get(c,1)},vignette=PI/8,setsar=1,tpad=stop_mode=clone:stop_duration=3,format=yuv420p"
     o=f'{d}/{i:02d}.mp4';sp.run(['ffmpeg','-v','error','-y','-ss',str(ss),'-i',str(f),'-vf',vf,'-frames:v',str(n),'-an','-c:v','libx264','-preset','ultrafast','-crf','12',o],check=True);return o
 F=lambda s:ImageFont.truetype(str(H/'fonts/Rubik_800ExtraBold.ttf'),s)
 F1=F(104)
