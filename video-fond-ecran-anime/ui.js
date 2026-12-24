@@ -13,7 +13,7 @@ export const T = {
     tag: { avant: 'AVANT', apres: 'APRÈS', an: 'animé', free: '100 % gratuit', via: 'avec TikTok', easy: 'facile', sub: 'abonne-toi', fav: 'favoris ★', open: 'ouvre TikTok', s: ['1', '2', '3', '4', '5', '6'], ch: 'à toi de choisir', me: 'celle-ci ✓', sh: 'Partager', sw: 'défile à droite', d1: "Définir comme fond d'écran", again: 'encore une fois', d2: "Définir un fond d'écran", o1: "écran d'accueil", o2: 'accueil + verrouillage', done: 'animé et stylé ✓', next: 'à bientôt !' }
   },
   de: {
-    acc: 'psklartext',
+    acc: 'handygeheimnisse',
     date: 'Donnerstag, 24. Dezember', apps: ['Musik', 'Fotos', 'Kalender', 'Notizen', 'Karten', 'Wetter', 'TikTok', 'Einstell.'],
     follow: 'Folgen', followed: 'Gefolgt ✓', bio: 'Handy-Tricks, jeden Tag', st: ['Gefolgt', 'Follower', 'Likes'], fav: 'Zu Favoriten hinzugefügt', feed: ['Folge ich', 'Für dich'],
     sb: 'Suchen', q: 'animierter Hintergrund 4K', tabs: ['Top', 'Videos', 'Fotos', 'Sounds'], cap: 'Animierter Hintergrund 4K', share: 'Teilen mit', ppl: ['Freund', 'Familie', 'Gruppe', 'Mehr', 'Freund 2'],
