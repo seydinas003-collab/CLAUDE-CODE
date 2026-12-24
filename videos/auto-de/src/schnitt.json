@@ -25,115 +25,115 @@
    {
     "src": "snowair.webm",
     "in": 9.6,
-    "bis": 1.46
+    "bis": 1.728
    },
    {
     "src": "aston.webm",
     "in": 40.5,
-    "bis": 2.9,
+    "bis": 3.371,
     "x": 0.38
    },
    {
     "src": "snowair.webm",
     "in": 2.3,
-    "bis": 4.4,
+    "bis": 4.928,
     "x": 0.54,
     "push": -0.08
    },
    {
     "src": "snowcar.webm",
     "in": 108,
-    "bis": 5.65,
+    "bis": 6.164,
     "tempo": 2,
     "x": 0.5
    },
    {
     "src": "aston.webm",
     "in": 573,
-    "bis": 6.65,
+    "bis": 7.476,
     "x": 0.42,
     "flash": 1
    },
    {
     "src": "snowcar.webm",
     "in": 8,
-    "bis": 8,
+    "bis": 8.982,
     "tempo": 6
    },
    {
     "src": "snowair.webm",
     "in": 36.5,
-    "bis": 9.35,
+    "bis": 10.56,
     "x": 0.5
    },
    {
     "src": "mg.webm",
     "in": 48,
-    "bis": 10.35,
+    "bis": 11.615,
     "x": 0.75
    },
    {
     "src": "mg.webm",
     "in": 126,
-    "bis": 11.75,
+    "bis": 13.043,
     "x": 0.55,
     "push": 0.14
    },
    {
     "src": "night.webm",
     "in": 13,
-    "bis": 12.97,
+    "bis": 14.527,
     "x": 0.42,
     "flash": 1
    },
    {
     "src": "night.webm",
     "in": 101,
-    "bis": 14.3,
+    "bis": 15.989,
     "x": 0.55
    },
    {
     "src": "dusk.webm",
     "in": 2,
-    "bis": 15.72,
+    "bis": 17.456,
     "tempo": 1.5,
     "x": 0.62
    },
    {
     "src": "snow2.webm",
     "in": 37,
-    "bis": 17.45,
+    "bis": 19.348,
     "x": 0.5,
     "tempo": 1.3
    },
    {
     "src": "snowcar.webm",
     "in": 150,
-    "bis": 18.87,
+    "bis": 20.908,
     "tempo": 5,
     "x": 0.55
    },
    {
     "src": "snowair.webm",
     "in": 13.5,
-    "bis": 19.7,
+    "bis": 21.848,
     "flash": 1
    },
    {
     "src": "aston.webm",
     "in": 159,
-    "bis": 21.2,
+    "bis": 23.196,
     "x": 0.42
    },
    {
     "src": "snowair.webm",
     "in": 40.5,
-    "bis": 22.62
+    "bis": 24.664
    },
    {
     "src": "snowair.webm",
     "in": 26.8,
-    "bis": 24.3,
+    "bis": 26.39,
     "push": 0.15,
     "x": 0.53
    }
@@ -141,27 +141,27 @@
   "sfx": [
    [
     "anlassen.wav",
-    0.5,
+    0.44,
     -15
    ],
    [
     "wusch.wav",
-    5.3,
+    5.721,
     -10
    ],
    [
     "wusch.wav",
-    11.4,
+    12.809,
     -10
    ],
    [
     "wusch.wav",
-    18.5,
+    20.479,
     -10
    ],
    [
     "zug.wav",
-    18.9,
+    20.944,
     -17
    ]
   ]
@@ -188,8 +188,8 @@
    "münze"
   ],
   "oben": [
-   7.45,
-   12.35
+   8.311,
+   13.38
   ],
   "ersetzen": {
    "eins Komma sechs Millimeter": "1,6 mm",
@@ -200,98 +200,98 @@
    {
     "src": "fos.webm",
     "in": 156.5,
-    "bis": 1.53,
+    "bis": 1.687,
     "x": 0.45
    },
    {
     "src": "fos.webm",
     "in": 703.5,
-    "bis": 2.64,
+    "bis": 2.968,
     "x": 0.4
    },
    {
     "src": "aston.webm",
     "in": 207,
-    "bis": 4.45,
+    "bis": 4.729,
     "x": 0.42,
     "tempo": 1.5
    },
    {
     "src": "mg.webm",
     "in": 68,
-    "bis": 5.48,
+    "bis": 6.122,
     "x": 0.5,
     "flash": 1
    },
    {
     "src": "mg.webm",
     "in": 126.5,
-    "bis": 6.5,
+    "bis": 7.31,
     "x": 0.5,
     "push": -0.1
    },
    {
     "src": "fos.webm",
     "in": 173.5,
-    "bis": 7.45,
+    "bis": 8.311,
     "x": 0.75
    },
    {
     "src": "muenze.mp4",
     "in": 0,
-    "bis": 10.5,
+    "bis": 11.211,
     "push": 0,
     "grade": "null"
    },
    {
     "src": "muenze.mp4",
     "in": 4.1,
-    "bis": 12.35,
+    "bis": 13.38,
     "push": 0.05,
     "grade": "null"
    },
    {
     "src": "rain7.webm",
     "in": 3.5,
-    "bis": 13.3,
+    "bis": 14.48,
     "x": 0.33,
     "flash": 1
    },
    {
     "src": "rain7.webm",
     "in": 8.5,
-    "bis": 14.2,
+    "bis": 15.392,
     "x": 0.38
    },
    {
     "src": "mg.webm",
     "in": 106.5,
-    "bis": 15.5,
+    "bis": 16.677,
     "x": 0.85
    },
    {
     "src": "mg.webm",
     "in": 126.3,
-    "bis": 16.79,
+    "bis": 18.052,
     "x": 0.42,
     "push": 0.16
    },
    {
     "src": "snowair.webm",
     "in": 13.8,
-    "bis": 18.45,
+    "bis": 19.808,
     "flash": 1
    },
    {
     "src": "fos.webm",
     "in": 670.5,
-    "bis": 19.5,
+    "bis": 20.809,
     "x": 0.45
    },
    {
     "src": "rain7.webm",
     "in": 0.2,
-    "bis": 21.2,
+    "bis": 22.63,
     "x": 0.25,
     "push": 0.12
    }
@@ -299,27 +299,27 @@
   "sfx": [
    [
     "zug.wav",
-    0,
+    0.0,
     -19
    ],
    [
     "wusch.wav",
-    4.1,
+    4.46,
     -10
    ],
    [
     "wusch.wav",
-    7.1,
+    7.952,
     -12
    ],
    [
     "wusch.wav",
-    12,
+    12.843,
     -10
    ],
    [
     "wusch.wav",
-    16.45,
+    17.614,
     -10
    ]
   ]
@@ -350,52 +350,52 @@
    {
     "src": "kiir.webm",
     "in": 9,
-    "bis": 1.05,
+    "bis": 1.016,
     "x": 0.6
    },
    {
     "src": "night.webm",
     "in": 13,
-    "bis": 1.7,
+    "bis": 1.752,
     "x": 0.42
    },
    {
     "src": "aston.webm",
     "in": 100,
-    "bis": 2.55,
+    "bis": 2.662,
     "x": 0.42,
     "tempo": 1.5
    },
    {
     "src": "aston.webm",
     "in": 572.5,
-    "bis": 3.8,
+    "bis": 4.133,
     "x": 0.42,
     "flash": 1
    },
    {
     "src": "aston.webm",
     "in": 5,
-    "bis": 5.4,
+    "bis": 5.887,
     "x": 0.6
    },
    {
     "src": "dusk.webm",
     "in": 8,
-    "bis": 6.4,
+    "bis": 7.065,
     "x": 0.62,
     "tempo": 2
    },
    {
     "src": "night.webm",
     "in": 128,
-    "bis": 7.35,
+    "bis": 8.011,
     "x": 0.4
    },
    {
     "src": "aston.webm",
     "in": 645,
-    "bis": 8.55,
+    "bis": 9.352,
     "x": 0.5,
     "push": 0.12,
     "flash": 1
@@ -403,57 +403,57 @@
    {
     "src": "aston.webm",
     "in": 478.8,
-    "bis": 10.4,
+    "bis": 11.125,
     "x": 0.62
    },
    {
     "src": "aston.webm",
     "in": 290,
-    "bis": 11.5,
+    "bis": 12.176,
     "x": 0.42,
     "tempo": 2
    },
    {
     "src": "aston.webm",
     "in": 443.5,
-    "bis": 12.6,
+    "bis": 13.308,
     "x": 0.6
    },
    {
     "src": "rain7.webm",
     "in": 8.5,
-    "bis": 13.6,
+    "bis": 14.631,
     "x": 0.38,
     "flash": 1
    },
    {
     "src": "night.webm",
     "in": 155,
-    "bis": 14.75,
+    "bis": 15.963,
     "x": 0.45
    },
    {
     "src": "kiir.webm",
     "in": 3.2,
-    "bis": 15.9,
+    "bis": 17.04,
     "x": 0.55
    },
    {
     "src": "aston.webm",
     "in": 526.5,
-    "bis": 16.95,
+    "bis": 17.991,
     "x": 0.6
    },
    {
     "src": "aston.webm",
     "in": 17,
-    "bis": 18.55,
+    "bis": 20.037,
     "x": 0.5
    },
    {
     "src": "aston.webm",
     "in": 569,
-    "bis": 20.15,
+    "bis": 22.39,
     "x": 0.42,
     "push": 0.18
    }
@@ -461,33 +461,479 @@
   "sfx": [
    [
     "zug.wav",
-    0,
+    0.0,
     -14
    ],
    [
     "wusch.wav",
-    2.2,
+    2.264,
     -10
    ],
    [
     "wusch.wav",
-    7,
+    7.662,
     -10
    ],
    [
     "zug.wav",
-    10.3,
+    11.025,
     -15
    ],
    [
     "wusch.wav",
-    12.25,
+    12.884,
     -9
    ],
    [
     "zug.wav",
-    17,
+    18.025,
     -16
+   ]
+  ]
+ },
+ "4": {
+  "key": [
+   "drei",
+   "fehler",
+   "alles",
+   "kaum",
+   "verboten",
+   "80",
+   "frei",
+   "losfahren",
+   "flächen",
+   "hand",
+   "1euromünze",
+   "goldenen",
+   "rand",
+   "neue",
+   "reifen",
+   "tempolimit",
+   "traum",
+   "richt",
+   "geschwindigkeit",
+   "130kmh",
+   "kracht",
+   "mithaften",
+   "andere",
+   "regeln",
+   "auto",
+   "genieß",
+   "fahrt",
+   "welchen"
+  ],
+  "musik": "musik60.wav",
+  "oben": [
+   30.16,
+   34.72
+  ],
+  "titel": [
+   [
+    7.42,
+    10.81,
+    "FEHLER 1",
+    "KALTSTART"
+   ],
+   [
+    22.94,
+    26.09,
+    "FEHLER 2",
+    "REIFEN"
+   ],
+   [
+    36.769999999999996,
+    40.0,
+    "FEHLER 3",
+    "AUTOBAHN"
+   ]
+  ],
+  "clips": [
+   {
+    "src": "fos.webm",
+    "in": 159.5,
+    "bis": 1.33,
+    "x": 0.5
+   },
+   {
+    "src": "aston.webm",
+    "in": 572.5,
+    "bis": 2.21,
+    "x": 0.42
+   },
+   {
+    "src": "night.webm",
+    "in": 60,
+    "bis": 3.41,
+    "x": 0.42
+   },
+   {
+    "src": "aston.webm",
+    "in": 443.5,
+    "bis": 4.45,
+    "x": 0.6,
+    "tempo": 1.4
+   },
+   {
+    "src": "night.webm",
+    "in": 155,
+    "bis": 5.55,
+    "x": 0.45
+   },
+   {
+    "src": "fos.webm",
+    "in": 686.5,
+    "bis": 6.35,
+    "x": 0.55,
+    "flash": 1
+   },
+   {
+    "src": "mg.webm",
+    "in": 868,
+    "bis": 7.37,
+    "x": 0.6
+   },
+   {
+    "src": "snowair.webm",
+    "in": 2.3,
+    "bis": 9.07,
+    "x": 0.54,
+    "flash": 1
+   },
+   {
+    "src": "snowcar.webm",
+    "in": 10,
+    "bis": 10.81,
+    "x": 0.5,
+    "tempo": 6
+   },
+   {
+    "src": "snowair.webm",
+    "in": 9.6,
+    "bis": 12.17
+   },
+   {
+    "src": "aston.webm",
+    "in": 40.5,
+    "bis": 13.222,
+    "x": 0.38
+   },
+   {
+    "src": "mg.webm",
+    "in": 48,
+    "bis": 14.33,
+    "x": 0.75
+   },
+   {
+    "src": "snowair.webm",
+    "in": 36.5,
+    "bis": 15.53
+   },
+   {
+    "src": "night.webm",
+    "in": 101,
+    "bis": 17.21,
+    "x": 0.55,
+    "flash": 1
+   },
+   {
+    "src": "snow2.webm",
+    "in": 37,
+    "bis": 18.81,
+    "x": 0.5
+   },
+   {
+    "src": "snowcar.webm",
+    "in": 150,
+    "bis": 20.41,
+    "x": 0.55,
+    "tempo": 5
+   },
+   {
+    "src": "snowair.webm",
+    "in": 13.5,
+    "bis": 21.29,
+    "flash": 1
+   },
+   {
+    "src": "aston.webm",
+    "in": 159,
+    "bis": 22.89,
+    "x": 0.42
+   },
+   {
+    "src": "mg.webm",
+    "in": 68,
+    "bis": 23.94,
+    "x": 0.5,
+    "flash": 1
+   },
+   {
+    "src": "mg.webm",
+    "in": 126.2,
+    "bis": 24.99,
+    "x": 0.5,
+    "push": 0.12
+   },
+   {
+    "src": "fos.webm",
+    "in": 173.5,
+    "bis": 26.09,
+    "x": 0.75
+   },
+   {
+    "src": "aston.webm",
+    "in": 207,
+    "bis": 27.01,
+    "x": 0.42,
+    "tempo": 1.5
+   },
+   {
+    "src": "fos.webm",
+    "in": 703.5,
+    "bis": 28.17,
+    "x": 0.4
+   },
+   {
+    "src": "mg.webm",
+    "in": 106.5,
+    "bis": 30.16,
+    "x": 0.85
+   },
+   {
+    "src": "muenze.mp4",
+    "in": 0.55,
+    "bis": 32.48,
+    "push": 0,
+    "grade": "null"
+   },
+   {
+    "src": "muenze.mp4",
+    "in": 4.1,
+    "bis": 34.72,
+    "push": 0.05,
+    "grade": "null"
+   },
+   {
+    "src": "rain7.webm",
+    "in": 3.5,
+    "bis": 35.576,
+    "x": 0.33,
+    "flash": 1
+   },
+   {
+    "src": "rain7.webm",
+    "in": 0.2,
+    "bis": 36.72,
+    "x": 0.25
+   },
+   {
+    "src": "kiir.webm",
+    "in": 9,
+    "bis": 37.72,
+    "x": 0.6,
+    "flash": 1
+   },
+   {
+    "src": "aston.webm",
+    "in": 100,
+    "bis": 38.72,
+    "x": 0.42,
+    "tempo": 2
+   },
+   {
+    "src": "aston.webm",
+    "in": 560,
+    "bis": 40.0,
+    "x": 0.42,
+    "tempo": 3
+   },
+   {
+    "src": "aston.webm",
+    "in": 266,
+    "bis": 41.2,
+    "x": 0.42,
+    "tempo": 2
+   },
+   {
+    "src": "aston.webm",
+    "in": 5,
+    "bis": 41.88,
+    "x": 0.6
+   },
+   {
+    "src": "fos.webm",
+    "in": 289.5,
+    "bis": 42.88,
+    "x": 0.5
+   },
+   {
+    "src": "aston.webm",
+    "in": 645,
+    "bis": 44.04,
+    "x": 0.5,
+    "push": 0.12,
+    "flash": 1
+   },
+   {
+    "src": "aston.webm",
+    "in": 478.8,
+    "bis": 45.6,
+    "x": 0.62
+   },
+   {
+    "src": "aston.webm",
+    "in": 350,
+    "bis": 46.456,
+    "x": 0.42,
+    "tempo": 2.5
+   },
+   {
+    "src": "rain7.webm",
+    "in": 8.5,
+    "bis": 47.2,
+    "x": 0.38,
+    "flash": 1
+   },
+   {
+    "src": "night.webm",
+    "in": 128,
+    "bis": 48.64,
+    "x": 0.4
+   },
+   {
+    "src": "kiir.webm",
+    "in": 3.2,
+    "bis": 49.48,
+    "x": 0.55
+   },
+   {
+    "src": "aston.webm",
+    "in": 526.5,
+    "bis": 50.38,
+    "x": 0.6
+   },
+   {
+    "src": "aston.webm",
+    "in": 17,
+    "bis": 51.84,
+    "x": 0.5,
+    "flash": 1
+   },
+   {
+    "src": "mg.webm",
+    "in": 732,
+    "bis": 52.88,
+    "x": 0.5
+   },
+   {
+    "src": "mg.webm",
+    "in": 849.5,
+    "bis": 53.84,
+    "x": 0.3
+   },
+   {
+    "src": "snowair.webm",
+    "in": 26.8,
+    "bis": 54.744,
+    "x": 0.53
+   },
+   {
+    "src": "aston.webm",
+    "in": 195,
+    "bis": 56.24,
+    "x": 0.42,
+    "tempo": 2
+   },
+   {
+    "src": "night.webm",
+    "in": 13,
+    "bis": 57.34,
+    "x": 0.42
+   },
+   {
+    "src": "aston.webm",
+    "in": 569,
+    "bis": 60.0,
+    "x": 0.42,
+    "push": 0.18,
+    "flash": 1
+   }
+  ],
+  "sfx": [
+   [
+    "zug.wav",
+    0,
+    -19
+   ],
+   [
+    "wusch.wav",
+    3.06,
+    -12
+   ],
+   [
+    "zug.wav",
+    5.35,
+    -9
+   ],
+   [
+    "wusch.wav",
+    7.0200000000000005,
+    -9
+   ],
+   [
+    "anlassen.wav",
+    9.33,
+    -9
+   ],
+   [
+    "wusch.wav",
+    15.18,
+    -11
+   ],
+   [
+    "zug.wav",
+    20.41,
+    -15
+   ],
+   [
+    "wusch.wav",
+    22.54,
+    -9
+   ],
+   [
+    "wusch.wav",
+    29.81,
+    -12
+   ],
+   [
+    "wusch.wav",
+    34.37,
+    -10
+   ],
+   [
+    "wusch.wav",
+    36.37,
+    -9
+   ],
+   [
+    "zug.wav",
+    38.339999999999996,
+    -10
+   ],
+   [
+    "wusch.wav",
+    46.300000000000004,
+    -10
+   ],
+   [
+    "zug.wav",
+    50.28,
+    -11
+   ],
+   [
+    "zug.wav",
+    57.440000000000005,
+    -12
    ]
   ]
  }

@@ -23,3 +23,10 @@ Hundertdreißig. Das ist die Richtgeschwindigkeit.
 Fährst du schneller, ist das erlaubt. Doch wenn es kracht, kannst du mithaften.
 Selbst wenn der andere den Fehler macht.
 Freiheit hat kein Limit. Verantwortung auch nicht.
+
+## 4. Drei Fehler (60 Sekunden)
+Drei Fehler. Fast jeder Autofahrer macht sie. Und einer kann dich alles kosten.
+Fehler eins: der Kaltstart. Minus fünf Grad. Du lässt den Motor im Stand warmlaufen. Er wird kaum warm. Und es ist verboten. Achtzig Euro Strafe. Besser: Scheiben frei. Losfahren. Niedrige Drehzahl.
+Fehler zwei: die Reifen. Vier Flächen halten dich auf der Straße. Jede kaum größer als deine Hand. Steck eine Ein-Euro-Münze ins Profil. Siehst du den ganzen goldenen Rand? Dann brauchst du neue Reifen.
+Fehler drei: die Autobahn. Kein Tempolimit. Der Traum von Millionen. Doch die Richtgeschwindigkeit ist hundertdreißig. Fährst du schneller und es kracht, kannst du mithaften. Selbst wenn der andere den Fehler macht.
+Kenn die Regeln. Kenn dein Auto. Und dann: genieß jede Fahrt. Welchen Fehler hast du schon gemacht?
