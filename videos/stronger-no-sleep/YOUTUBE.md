@@ -49,5 +49,5 @@ Would you open the package? Write SLEEP or STAY AWAKE 👇
 - Randy Gardner, 264 h, puis environ 14 h de sommeil : Gulevich, Dement, Johnson, 1966
 
 ## Refaire la vidéo
-`python3 src/audio.py` (son), `bash src/build.sh` (images et assemblage), `node src/thumb.js thumbnail-1280x720.png` (miniature).
+`python3 src/timeline.py` (voix), `python3 src/audio.py` (son), `bash src/build.sh` (images et assemblage), `node src/thumb.js thumbnail-1280x720.png` (miniature).
 Le texte est dans `src/script.txt`, les plans dans `src/scenes.js`, les personnages dans `src/props.js`.

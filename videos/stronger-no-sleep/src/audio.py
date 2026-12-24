@@ -139,7 +139,7 @@ P(boom(3.2),'boom',2,.8);P(crash(2.5),'boom',.7,.8);P(creak(3),'n11',.8,3.2);P(w
 P(riser(1.6),'grab',.6,.1);P(boom(),'grab.hold',1.5);P(creak(1.2),'grab.hold',1)
 for j in range(4):P(creak(1.6),'math',.4,j*2.3)
 P(bell(1046,.8),'math',.25,2.9);[P(tick(900+j*50),'math.hours',.4,j*.1) for j in range(20)]
-for j in range(7):P(thud(.25),'steps',.9,.3+j*.6);P(tick(500),'steps',.7,.3+j*.6)
+for j in range(4):P(thud(.25),'steps',.9,.3+j*.6);P(tick(500),'steps',.7,.3+j*.6)
 P(creak(1),'lull.slip',1.1);P(boom(),'lull.slip',1.3);P(gliss(700,200,.6,2),'lull.slip',.25)
 P(boom(1.5),'hat',.8);P(crash(.8),'hat',.3);P(bell(784,2),'nanaw.ask2',.3);[P(bell(f,1.4),'mem',.25,1+j*.75) for j,f in enumerate((784,988,1318))]
 P(riser(1.8),'wake',.8,-1.8);P(boom(),'wake',1.5);P(crash(2),'wake',.5)
@@ -158,10 +158,15 @@ P(pop(),'cta.sub',.8);P(tick(1800),'cta.sub',.9,1.15);[P(bell(f,.9),'cta.sub',.2
 def save(p,x,pk):
     x=x[:N]/np.abs(x[:N]).max()*pk;w=wave.open(str(p),'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((x*32767).astype('<i2').tobytes());w.close()
 save(A/'m.wav',np.tanh(mus*.55),.8);save(A/'f.wav',np.tanh(fx*.75),.9)
-q=sp.run(['ffmpeg','-hide_banner','-i',str(A/'voice.wav'),'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;vl=float(re.findall(r'I:\s+(-[\d.]+) LUFS',q)[-1])
-sp.run(['ffmpeg','-v','error','-y','-i',str(A/'voice.wav'),'-i',str(A/'m.wav'),'-i',str(A/'f.wav'),'-filter_complex',
+# Voss et Iffy un peu plus forts, pour rester clairs sur la musique
+w=wave.open(str(A/'voice.wav'));vr,vc=w.getframerate(),w.getnchannels();vx=np.frombuffer(w.readframes(-1),'<i2').reshape(-1,vc).astype('f8');g=np.ones(len(vx))
+for s,a,b,_ in D['caps']:
+    if s in 'VI':g[int((a-.05)*vr):int((b+.12)*vr)]=1.5
+g=np.convolve(g,np.ones(441)/441,'same');w=wave.open(str(A/'v.wav'),'wb');w.setnchannels(vc);w.setsampwidth(2);w.setframerate(vr);w.writeframes(np.clip(vx*g[:,None],-32767,32767).astype('<i2').tobytes());w.close()
+q=sp.run(['ffmpeg','-hide_banner','-i',str(A/'v.wav'),'-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;vl=float(re.findall(r'I:\s+(-[\d.]+) LUFS',q)[-1])
+sp.run(['ffmpeg','-v','error','-y','-i',str(A/'v.wav'),'-i',str(A/'m.wav'),'-i',str(A/'f.wav'),'-filter_complex',
 f"[0:a]aresample=44100,aformat=channel_layouts=mono,volume={-18-vl}dB,highpass=f=75,equalizer=f=3500:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=90:makeup=2,apad,atrim=0:{dur},asplit=3[v][s1][s2];[1:a]volume=-12dB[m];[m][s1]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=350[md];[2:a]volume=-8dB[f];[f][s2]sidechaincompress=threshold=0.08:ratio=2.5:attack=5:release=140[fd];[v][md][fd]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100,aformat=channel_layouts=stereo,afade=t=out:st={dur-1}:d=1[a]",'-map','[a]','-t',str(dur),str(A/'mix.wav')],check=True)
 for k in('m','f'):
     r=sp.run(['ffmpeg','-hide_banner','-i',str(A/f'{k}.wav'),'-af','volumedetect','-f','null','-'],capture_output=True,text=True).stderr;print(k,re.findall(r'mean_volume.*',r))
     (A/f'{k}.wav').unlink()
-print('voix',vl)
+(A/'v.wav').unlink();print('voix',vl)
