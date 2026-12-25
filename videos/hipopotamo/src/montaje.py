@@ -1,22 +1,20 @@
-"""python3 montaje.py carpeta_clips salida.mp4 [@cuenta] : planos reales (Wikimedia Commons) + voz + subtítulos, sellos, música y efectos originales."""
+"""python3 montaje.py carpeta_clips salida.mp4 [@cuenta] [carpeta_proyecto] : planos reales (Wikimedia Commons) + voz + subtítulos, sellos, música y efectos originales."""
 import sys,subprocess as sp,pathlib,wave,tempfile,numpy as np
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image,ImageDraw,ImageFont
+H=pathlib.Path(__file__).parent;PR=pathlib.Path(sys.argv[4]).resolve() if len(sys.argv)>4 else H.parent
+sys.path.insert(0,str(PR/'src'))
 from palabras import G
-from planos import P,LUZ
-H=pathlib.Path(__file__).parent;CL,OUT=sys.argv[1:3];W,HT,FPS,DUR=1080,1920,30,68.4
+from planos import P,LUZ,COLOR,S,DUR,BOOM,CALMA
+CL,OUT=sys.argv[1:3];W,HT,FPS=1080,1920,30
 MARCA=sys.argv[3] if len(sys.argv)>3 else '@expedientesalvaje'
-# sellos: inicio, fin, texto, color, y
-S=[(.1,1.6,'SE BUSCA',(255,60,50),330),(3.28,4.7,'500 AL AÑO',(255,60,50),330),(10.72,12.3,'2 TONELADAS',(255,170,40),330),(15.89,17.3,'50 CM',(255,225,40),330),(17.73,19.2,'150°',(255,225,40),330),
-(20.53,21.6,'VEGETARIANO',(110,255,90),330),(22.0,23.5,'40 KILOS',(110,255,90),330),(28.29,30,'30 KM/H',(255,225,40),330),(34.0,34.7,'¿NADAR? NO',(90,230,255),330),(39.96,41.1,'Zzz...',(90,230,255),330),(42.76,44.05,'¿SANGRE?',(255,60,50),330),
-(45.16,46.4,'PROTECTOR SOLAR',(255,225,40),330),(52.24,54.05,'4 HIPOPÓTAMOS',(90,230,255),330),(56.16,57.0,'+200',(255,60,50),330),(59.52,60.6,'CASO CERRADO',(255,60,50),330),(63.6,64.2,'¿LEÓN?',(255,170,40),330),(64.48,65.3,'¿HIPOPÓTAMO?',(255,60,50),330)]
 def dims(f):
     a=sp.run(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height','-of','csv=p=0',f],capture_output=True,text=True).stdout.strip().split(',');return int(a[0]),int(a[1])
 def shot(a):
     i,d=a;t0,c,ss,x0,x1,yc,z,v=P[i];n=round((P[i+1][0] if i+1<len(P) else DUR)*FPS)-round(t0*FPS);D=n/FPS;f=next(pathlib.Path(CL).glob(c+'.*'));w0,h0=dims(f)
     h=int(h0/z)//2*2;w=min(w0,int(h*9/16))//2*2;x=f"clip(({x0}+({x1}-{x0})*min(t/{D},1))*{w0}-{w/2},0,{w0-w})";y=int(min(max(yc*h0-h/2,0),h0-h))
     k=.05 if i%2 else -.05;zz=f"(1.06+{k}*(on/{n}-.5))"
-    vf=f"setpts=(PTS-STARTPTS)/{v},fps=30,crop={w}:{h}:'{x}':{y},scale=1296:2304:flags=lanczos,zoompan=z='{zz}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d=1:s={W}x{HT}:fps=30,unsharp=5:5:0.7,eq=contrast=1.08:saturation=1.18:gamma={LUZ.get(c,1)},vignette=PI/8,setsar=1,tpad=stop_mode=clone:stop_duration=3,format=yuv420p"
+    vf=f"setpts=(PTS-STARTPTS)/{v},fps=30,crop={w}:{h}:'{x}':{y},scale=1296:2304:flags=lanczos,zoompan=z='{zz}':x='(iw-iw/zoom)/2':y='(ih-ih/zoom)/2':d=1:s={W}x{HT}:fps=30,unsharp=5:5:0.7,eq=contrast={COLOR.get(c,(1.08,1.18))[0]}:saturation={COLOR.get(c,(1.08,1.18))[1]}:gamma={LUZ.get(c,1)},vignette=PI/8,setsar=1,tpad=stop_mode=clone:stop_duration=3,format=yuv420p"
     o=f'{d}/{i:02d}.mp4';sp.run(['ffmpeg','-v','error','-y','-ss',str(ss),'-i',str(f),'-vf',vf,'-frames:v',str(n),'-an','-c:v','libx264','-preset','ultrafast','-crf','12',o],check=True);return o
 F=lambda s:ImageFont.truetype(str(H/'fonts/Rubik_800ExtraBold.ttf'),s)
 F1=F(104)
@@ -63,7 +61,7 @@ def audio(out):
     def boom():t=T(1.1);return np.sin(2*np.pi*(38*t+9*(1-np.exp(-t*18))))*np.exp(-t*3.6)
     b=60/104;roots=[40,40,45,47];mel=[0,None,7,6,None,3,None,-2,0,None,3,None,7,None,8,7];i=0
     while i*b/2<DUR-.8:
-        t=i*b/2;r=roots[i//16%4];q=36.4<=t<41.1 or 59.5<=t<61
+        t=i*b/2;r=roots[i//16%4];q=any(a<=t<b for a,b in CALMA)
         if i%2==0 or i%8==7:put(m,bass(hz(r+(7 if i%8==6 else 0))),t,.34)
         if mel[i%16] is not None:put(m,pizz(hz(r+24+mel[i%16])),t,.25)
         if not q and t>1.6:
@@ -72,14 +70,14 @@ def audio(out):
             put(m,snap()[:1500]*np.linspace(1,0,1500),t+(b/6 if i%2 else 0),.07)
         i+=1
     for s in P[1:]:k=T(.28);put(x,band(rng.normal(size=len(k)),500,4000)*np.exp(-((k-.14)/.05)**2),s[0]-.14,.11)
-    for j,s in enumerate(S):put(x,boom() if j in(0,1,7,13,14,16) else kick(),s[0],.75);put(x,snap(),s[0],.3)
+    for j,s in enumerate(S):put(x,boom() if j in BOOM else kick(),s[0],.75);put(x,snap(),s[0],.3)
     y=np.tanh(m/np.abs(m).max()*1.5)*.45+np.tanh(x*.8)*.5;y=y[:N];y[-SR:]*=np.linspace(1,0,SR);w=wave.open(out,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes());w.close()
 if __name__=='__main__':
   with tempfile.TemporaryDirectory() as d:
     with ThreadPoolExecutor(4) as ex:o=list(ex.map(shot,[(i,d) for i in range(len(P))]))
     pathlib.Path(d,'l').write_text(''.join(f"file '{q}'\n" for q in o));audio(d+'/m.wav')
     r=sp.Popen(['ffmpeg','-v','error','-f','concat','-safe','0','-i',d+'/l','-pix_fmt','yuv420p','-f','rawvideo','-'],stdout=sp.PIPE)
-    p=sp.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','yuv420p','-s',f'{W}x{HT}','-r','30','-i','-','-i',str(H.parent/'audio/es.mp3'),'-i',d+'/m.wav','-filter_complex','[1:a]aresample=44100,aformat=channel_layouts=mono,apad,asplit[v][k];[2:a]volume=-4dB[m];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=15:release=300[d];[v][d]amix=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100[a]','-map','0:v','-map','[a]','-t',str(DUR),'-c:v','libx264','-preset','veryfast','-crf','20','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',OUT],stdin=sp.PIPE)
+    p=sp.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','yuv420p','-s',f'{W}x{HT}','-r','30','-i','-','-i',str(PR/'audio/es.mp3'),'-i',d+'/m.wav','-filter_complex','[1:a]aresample=44100,aformat=channel_layouts=mono,apad,asplit[v][k];[2:a]volume=-4dB[m];[m][k]sidechaincompress=threshold=0.03:ratio=4:attack=15:release=300[d];[v][d]amix=2:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,aresample=44100[a]','-map','0:v','-map','[a]','-t',str(DUR),'-c:v','libx264','-preset','veryfast','-crf','20','-maxrate','9M','-bufsize','18M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-movflags','+faststart',OUT],stdin=sp.PIPE)
     n=W*HT;i=0
     while len(b:=r.stdout.read(n*3//2))==n*3//2:
         b=bytearray(b);a=np.frombuffer(b,np.uint8);Y=a[:n].reshape(HT,W);U=a[n:n+n//4].reshape(HT//2,W//2);V=a[n+n//4:].reshape(HT//2,W//2)
