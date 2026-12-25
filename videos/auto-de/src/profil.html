@@ -1,0 +1,29 @@
+<!doctype html><meta charset=utf-8><style>@font-face{font-family:IB;src:url(fonts/Inter-700.woff2);font-weight:700}body{margin:0;background:#000}</style><canvas id=c></canvas><script>
+// Logo: Drehzahlmesser als Sprechblase (PS + Klartext)
+const c=document.getElementById('c'),g=c.getContext('2d'),A='#ffc23d',R='#ff4a3d',W='#f6f4ef',rad=d=>d*Math.PI/180;
+function bg(w,h,cx,cy,r){let q=g.createRadialGradient(cx,cy,0,cx,cy,r);q.addColorStop(0,'#2b2e35');q.addColorStop(1,'#0b0c0f');g.fillStyle=q;g.fillRect(0,0,w,h)}
+function logo(cx,cy,s){g.save();g.translate(cx,cy);g.scale(s,s);
+ const r=330,a0=140,a1=400,red=345;
+ // Blase
+ g.fillStyle='#0a0b0d';g.beginPath();g.arc(0,0,r+36,0,7);g.fill();
+ g.lineWidth=44;g.lineCap='butt';
+ g.strokeStyle=A;g.beginPath();g.arc(0,0,r,rad(a0),rad(red-3));g.stroke();
+ g.strokeStyle=R;g.beginPath();g.arc(0,0,r,rad(red),rad(a1));g.stroke();
+ // Sprechblasen-Spitze am Anfang der Skala
+ const p=(d,q)=>[Math.cos(rad(d))*q,Math.sin(rad(d))*q];
+ g.fillStyle=A;g.beginPath();g.moveTo(...p(a0+20,r+21));g.lineTo(...p(a0-9,r+128));g.lineTo(...p(a0-.2,r-22));g.closePath();g.fill();
+ // Teilstriche
+ for(let i=0;i<=8;i++){const d=a0+(a1-a0)*i/8;g.strokeStyle=d>=red?R:W;g.lineWidth=11;g.beginPath();g.moveTo(...p(d,r-44));g.lineTo(...p(d,r-78));g.stroke()}
+ // PS
+ g.fillStyle=W;g.font='700 300px IB';g.textAlign='center';g.textBaseline='alphabetic';g.letterSpacing='-14px';g.transform(1,0,-.16,1,0,0);g.fillText('PS',-2,82);
+ g.letterSpacing='0px';g.fillStyle=A;g.fillRect(-150,128,190,20);g.fillStyle=R;g.fillRect(54,128,80,20);
+ g.restore()}
+window.draw=async k=>{await document.fonts.load('700 80px IB');
+ if(k=='bild'){c.width=c.height=1080;bg(1080,1080,540,480,760);logo(540,528,1.06)}
+ else{c.width=2560;c.height=1440;bg(2560,1440,1280,720,1500);
+  // sicherer YouTube-Bereich: 1546x423 in der Mitte
+  g.save();g.globalAlpha=.5;for(let i=0;i<7;i++){g.strokeStyle=i%3?'#24272d':A;g.lineWidth=i%3?26:5;g.beginPath();g.moveTo(1900+i*110,1440);g.lineTo(2300+i*110,0);g.stroke();g.beginPath();g.moveTo(-440+i*110,1440);g.lineTo(-40+i*110,0);g.stroke()}g.restore();
+  logo(760,712,.47);g.textAlign='left';g.textBaseline='alphabetic';g.fillStyle=W;g.font='700 148px IB';g.letterSpacing='-6px';g.fillText('PS',1010,730);const m=g.measureText('PS ').width;g.fillStyle=A;g.fillText('Klartext',1010+m,730);
+  g.letterSpacing='0px';g.fillStyle='#c9ccd2';g.font='700 50px IB';g.fillText('Autowissen. Kurz. Klar. Ehrlich.',1016,816)}
+ return c.toDataURL('image/png')}
+</script>
