@@ -1,0 +1,1709 @@
+[
+  {
+    "language_code": "",
+    "language_probability": 1,
+    "text": "He mailed the cops a photo of eighty dollars. You see, two days ago he's late for work, so he floors it down an empty road, right past a speed camera. And now, there's a ticket in his mailbox. Eighty bucks. But the only proof they've got is a photo of his car. So he figures, fine. You send me a photo, I'll send you one back. He lays out eighty dollars, takes a picture, and mails it. At the station, the sheriff opens it, stares at it, and doesn't say a word. He just grabs his own camera. Next morning, there's a new envelope. The guy tears it open, laughing. And inside, there's one photo. Handcuffs. So he grabs the real cash, jumps in his car, and drives to the station as fast as he can. Right past the speed camera.",
+    "words": [
+      {
+        "text": "He",
+        "start": 0.17,
+        "end": 0.408,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.408,
+        "end": 0.44,
+        "type": "spacing"
+      },
+      {
+        "text": "mailed",
+        "start": 0.44,
+        "end": 0.684,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.684,
+        "end": 0.7,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 0.7,
+        "end": 0.829,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 0.829,
+        "end": 0.84,
+        "type": "spacing"
+      },
+      {
+        "text": "cops",
+        "start": 0.84,
+        "end": 1.081,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.081,
+        "end": 1.11,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 1.11,
+        "end": 1.288,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.288,
+        "end": 1.32,
+        "type": "spacing"
+      },
+      {
+        "text": "photo",
+        "start": 1.32,
+        "end": 1.726,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 1.726,
+        "end": 1.8,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 1.8,
+        "end": 2.008,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.008,
+        "end": 2.04,
+        "type": "spacing"
+      },
+      {
+        "text": "eighty",
+        "start": 2.04,
+        "end": 2.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.328,
+        "end": 2.36,
+        "type": "spacing"
+      },
+      {
+        "text": "dollars.",
+        "start": 2.36,
+        "end": 2.889,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 2.889,
+        "end": 3.16,
+        "type": "spacing"
+      },
+      {
+        "text": "You",
+        "start": 3.16,
+        "end": 3.308,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.308,
+        "end": 3.32,
+        "type": "spacing"
+      },
+      {
+        "text": "see,",
+        "start": 3.32,
+        "end": 3.689,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 3.689,
+        "end": 3.96,
+        "type": "spacing"
+      },
+      {
+        "text": "two",
+        "start": 3.96,
+        "end": 4.103,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.103,
+        "end": 4.115,
+        "type": "spacing"
+      },
+      {
+        "text": "days",
+        "start": 4.115,
+        "end": 4.332,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.332,
+        "end": 4.354,
+        "type": "spacing"
+      },
+      {
+        "text": "ago",
+        "start": 4.354,
+        "end": 4.602,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.602,
+        "end": 4.62,
+        "type": "spacing"
+      },
+      {
+        "text": "he's",
+        "start": 4.62,
+        "end": 4.827,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 4.827,
+        "end": 4.834,
+        "type": "spacing"
+      },
+      {
+        "text": "late",
+        "start": 4.834,
+        "end": 5.034,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.034,
+        "end": 5.05,
+        "type": "spacing"
+      },
+      {
+        "text": "for",
+        "start": 5.05,
+        "end": 5.147,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.147,
+        "end": 5.16,
+        "type": "spacing"
+      },
+      {
+        "text": "work,",
+        "start": 5.16,
+        "end": 5.586,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.586,
+        "end": 5.77,
+        "type": "spacing"
+      },
+      {
+        "text": "so",
+        "start": 5.77,
+        "end": 5.903,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 5.903,
+        "end": 5.903,
+        "type": "spacing"
+      },
+      {
+        "text": "he",
+        "start": 5.903,
+        "end": 6.034,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.034,
+        "end": 6.05,
+        "type": "spacing"
+      },
+      {
+        "text": "floors",
+        "start": 6.05,
+        "end": 6.357,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.357,
+        "end": 6.36,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 6.36,
+        "end": 6.501,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.501,
+        "end": 6.512,
+        "type": "spacing"
+      },
+      {
+        "text": "down",
+        "start": 6.512,
+        "end": 6.73,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.73,
+        "end": 6.751,
+        "type": "spacing"
+      },
+      {
+        "text": "an",
+        "start": 6.751,
+        "end": 6.86,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 6.86,
+        "end": 6.86,
+        "type": "spacing"
+      },
+      {
+        "text": "empty",
+        "start": 6.86,
+        "end": 7.147,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.147,
+        "end": 7.16,
+        "type": "spacing"
+      },
+      {
+        "text": "road,",
+        "start": 7.16,
+        "end": 7.578,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 7.578,
+        "end": 7.86,
+        "type": "spacing"
+      },
+      {
+        "text": "right",
+        "start": 7.86,
+        "end": 8.089,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.089,
+        "end": 8.11,
+        "type": "spacing"
+      },
+      {
+        "text": "past",
+        "start": 8.11,
+        "end": 8.35,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.35,
+        "end": 8.35,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 8.35,
+        "end": 8.448,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.448,
+        "end": 8.448,
+        "type": "spacing"
+      },
+      {
+        "text": "speed",
+        "start": 8.448,
+        "end": 8.809,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 8.809,
+        "end": 8.83,
+        "type": "spacing"
+      },
+      {
+        "text": "camera.",
+        "start": 8.83,
+        "end": 9.195,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.195,
+        "end": 9.7,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 9.7,
+        "end": 9.859,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 9.859,
+        "end": 9.87,
+        "type": "spacing"
+      },
+      {
+        "text": "now,",
+        "start": 9.87,
+        "end": 10.328,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.328,
+        "end": 10.35,
+        "type": "spacing"
+      },
+      {
+        "text": "there's",
+        "start": 10.35,
+        "end": 10.586,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.586,
+        "end": 10.586,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 10.586,
+        "end": 10.659,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.659,
+        "end": 10.67,
+        "type": "spacing"
+      },
+      {
+        "text": "ticket",
+        "start": 10.67,
+        "end": 10.958,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 10.958,
+        "end": 10.99,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 10.99,
+        "end": 11.094,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.094,
+        "end": 11.094,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 11.094,
+        "end": 11.218,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.218,
+        "end": 11.23,
+        "type": "spacing"
+      },
+      {
+        "text": "mailbox.",
+        "start": 11.23,
+        "end": 11.925,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 11.925,
+        "end": 12.24,
+        "type": "spacing"
+      },
+      {
+        "text": "Eighty",
+        "start": 12.24,
+        "end": 12.497,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 12.497,
+        "end": 12.51,
+        "type": "spacing"
+      },
+      {
+        "text": "bucks.",
+        "start": 12.51,
+        "end": 13.096,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.096,
+        "end": 13.303,
+        "type": "spacing"
+      },
+      {
+        "text": "But",
+        "start": 13.303,
+        "end": 13.472,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.472,
+        "end": 13.49,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 13.49,
+        "end": 13.617,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.617,
+        "end": 13.63,
+        "type": "spacing"
+      },
+      {
+        "text": "only",
+        "start": 13.63,
+        "end": 13.864,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 13.864,
+        "end": 13.88,
+        "type": "spacing"
+      },
+      {
+        "text": "proof",
+        "start": 13.88,
+        "end": 14.16,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.16,
+        "end": 14.182,
+        "type": "spacing"
+      },
+      {
+        "text": "they've",
+        "start": 14.182,
+        "end": 14.42,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.42,
+        "end": 14.42,
+        "type": "spacing"
+      },
+      {
+        "text": "got",
+        "start": 14.42,
+        "end": 14.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.608,
+        "end": 14.661,
+        "type": "spacing"
+      },
+      {
+        "text": "is",
+        "start": 14.661,
+        "end": 14.824,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.824,
+        "end": 14.84,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 14.84,
+        "end": 14.97,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 14.97,
+        "end": 14.981,
+        "type": "spacing"
+      },
+      {
+        "text": "photo",
+        "start": 14.981,
+        "end": 15.224,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.224,
+        "end": 15.24,
+        "type": "spacing"
+      },
+      {
+        "text": "of",
+        "start": 15.24,
+        "end": 15.37,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.37,
+        "end": 15.38,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 15.38,
+        "end": 15.53,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 15.53,
+        "end": 15.54,
+        "type": "spacing"
+      },
+      {
+        "text": "car.",
+        "start": 15.54,
+        "end": 16.153,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.153,
+        "end": 16.42,
+        "type": "spacing"
+      },
+      {
+        "text": "So",
+        "start": 16.42,
+        "end": 16.569,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.569,
+        "end": 16.58,
+        "type": "spacing"
+      },
+      {
+        "text": "he",
+        "start": 16.58,
+        "end": 16.729,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 16.729,
+        "end": 16.74,
+        "type": "spacing"
+      },
+      {
+        "text": "figures,",
+        "start": 16.74,
+        "end": 17.307,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 17.307,
+        "end": 17.62,
+        "type": "spacing"
+      },
+      {
+        "text": "fine.",
+        "start": 17.62,
+        "end": 18.055,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.055,
+        "end": 18.26,
+        "type": "spacing"
+      },
+      {
+        "text": "You",
+        "start": 18.26,
+        "end": 18.404,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.404,
+        "end": 18.42,
+        "type": "spacing"
+      },
+      {
+        "text": "send",
+        "start": 18.42,
+        "end": 18.594,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.594,
+        "end": 18.6,
+        "type": "spacing"
+      },
+      {
+        "text": "me",
+        "start": 18.6,
+        "end": 18.728,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.728,
+        "end": 18.74,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 18.74,
+        "end": 18.844,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 18.844,
+        "end": 18.844,
+        "type": "spacing"
+      },
+      {
+        "text": "photo,",
+        "start": 18.844,
+        "end": 19.401,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.401,
+        "end": 19.41,
+        "type": "spacing"
+      },
+      {
+        "text": "I'll",
+        "start": 19.41,
+        "end": 19.619,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.619,
+        "end": 19.62,
+        "type": "spacing"
+      },
+      {
+        "text": "send",
+        "start": 19.62,
+        "end": 19.835,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.835,
+        "end": 19.835,
+        "type": "spacing"
+      },
+      {
+        "text": "you",
+        "start": 19.835,
+        "end": 19.927,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 19.927,
+        "end": 19.94,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 19.94,
+        "end": 20.087,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.087,
+        "end": 20.1,
+        "type": "spacing"
+      },
+      {
+        "text": "back.",
+        "start": 20.1,
+        "end": 20.518,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 20.518,
+        "end": 20.893,
+        "type": "spacing"
+      },
+      {
+        "text": "He",
+        "start": 20.893,
+        "end": 21.042,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.042,
+        "end": 21.053,
+        "type": "spacing"
+      },
+      {
+        "text": "lays",
+        "start": 21.053,
+        "end": 21.271,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.271,
+        "end": 21.292,
+        "type": "spacing"
+      },
+      {
+        "text": "out",
+        "start": 21.292,
+        "end": 21.5,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.5,
+        "end": 21.532,
+        "type": "spacing"
+      },
+      {
+        "text": "eighty",
+        "start": 21.532,
+        "end": 21.761,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 21.761,
+        "end": 21.772,
+        "type": "spacing"
+      },
+      {
+        "text": "dollars,",
+        "start": 21.772,
+        "end": 22.449,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.449,
+        "end": 22.491,
+        "type": "spacing"
+      },
+      {
+        "text": "takes",
+        "start": 22.491,
+        "end": 22.68,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.68,
+        "end": 22.69,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 22.69,
+        "end": 22.8,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 22.8,
+        "end": 22.81,
+        "type": "spacing"
+      },
+      {
+        "text": "picture,",
+        "start": 22.81,
+        "end": 23.37,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.37,
+        "end": 23.37,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 23.37,
+        "end": 23.527,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.527,
+        "end": 23.54,
+        "type": "spacing"
+      },
+      {
+        "text": "mails",
+        "start": 23.54,
+        "end": 23.829,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 23.829,
+        "end": 23.85,
+        "type": "spacing"
+      },
+      {
+        "text": "it.",
+        "start": 23.85,
+        "end": 24.125,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.125,
+        "end": 24.49,
+        "type": "spacing"
+      },
+      {
+        "text": "At",
+        "start": 24.49,
+        "end": 24.654,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.654,
+        "end": 24.67,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 24.67,
+        "end": 24.799,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 24.799,
+        "end": 24.81,
+        "type": "spacing"
+      },
+      {
+        "text": "station,",
+        "start": 24.81,
+        "end": 25.369,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.369,
+        "end": 25.37,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 25.37,
+        "end": 25.519,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.519,
+        "end": 25.53,
+        "type": "spacing"
+      },
+      {
+        "text": "sheriff",
+        "start": 25.53,
+        "end": 25.898,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 25.898,
+        "end": 25.93,
+        "type": "spacing"
+      },
+      {
+        "text": "opens",
+        "start": 25.93,
+        "end": 26.218,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.218,
+        "end": 26.25,
+        "type": "spacing"
+      },
+      {
+        "text": "it,",
+        "start": 26.25,
+        "end": 26.687,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 26.687,
+        "end": 26.73,
+        "type": "spacing"
+      },
+      {
+        "text": "stares",
+        "start": 26.73,
+        "end": 27.118,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.118,
+        "end": 27.13,
+        "type": "spacing"
+      },
+      {
+        "text": "at",
+        "start": 27.13,
+        "end": 27.284,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.284,
+        "end": 27.3,
+        "type": "spacing"
+      },
+      {
+        "text": "it,",
+        "start": 27.3,
+        "end": 27.548,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.548,
+        "end": 27.684,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 27.684,
+        "end": 27.832,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 27.832,
+        "end": 27.844,
+        "type": "spacing"
+      },
+      {
+        "text": "doesn't",
+        "start": 27.844,
+        "end": 28.127,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.127,
+        "end": 28.13,
+        "type": "spacing"
+      },
+      {
+        "text": "say",
+        "start": 28.13,
+        "end": 28.237,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.237,
+        "end": 28.25,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 28.25,
+        "end": 28.34,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.34,
+        "end": 28.34,
+        "type": "spacing"
+      },
+      {
+        "text": "word.",
+        "start": 28.34,
+        "end": 28.763,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 28.763,
+        "end": 28.963,
+        "type": "spacing"
+      },
+      {
+        "text": "He",
+        "start": 28.963,
+        "end": 29.111,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.111,
+        "end": 29.122,
+        "type": "spacing"
+      },
+      {
+        "text": "just",
+        "start": 29.122,
+        "end": 29.295,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.295,
+        "end": 29.3,
+        "type": "spacing"
+      },
+      {
+        "text": "grabs",
+        "start": 29.3,
+        "end": 29.55,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.55,
+        "end": 29.56,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 29.56,
+        "end": 29.671,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.671,
+        "end": 29.682,
+        "type": "spacing"
+      },
+      {
+        "text": "own",
+        "start": 29.682,
+        "end": 29.89,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 29.89,
+        "end": 29.921,
+        "type": "spacing"
+      },
+      {
+        "text": "camera.",
+        "start": 29.921,
+        "end": 30.336,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 30.336,
+        "end": 31.28,
+        "type": "spacing"
+      },
+      {
+        "text": "Next",
+        "start": 31.28,
+        "end": 31.499,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 31.499,
+        "end": 31.52,
+        "type": "spacing"
+      },
+      {
+        "text": "morning,",
+        "start": 31.52,
+        "end": 32.059,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.059,
+        "end": 32.08,
+        "type": "spacing"
+      },
+      {
+        "text": "there's",
+        "start": 32.08,
+        "end": 32.318,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.318,
+        "end": 32.318,
+        "type": "spacing"
+      },
+      {
+        "text": "a",
+        "start": 32.318,
+        "end": 32.389,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.389,
+        "end": 32.4,
+        "type": "spacing"
+      },
+      {
+        "text": "new",
+        "start": 32.4,
+        "end": 32.608,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 32.608,
+        "end": 32.64,
+        "type": "spacing"
+      },
+      {
+        "text": "envelope.",
+        "start": 32.64,
+        "end": 33.164,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.164,
+        "end": 33.52,
+        "type": "spacing"
+      },
+      {
+        "text": "The",
+        "start": 33.52,
+        "end": 33.553,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.553,
+        "end": 33.553,
+        "type": "spacing"
+      },
+      {
+        "text": "guy",
+        "start": 33.553,
+        "end": 33.877,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 33.877,
+        "end": 33.92,
+        "type": "spacing"
+      },
+      {
+        "text": "tears",
+        "start": 33.92,
+        "end": 34.145,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.145,
+        "end": 34.17,
+        "type": "spacing"
+      },
+      {
+        "text": "it",
+        "start": 34.17,
+        "end": 34.308,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.308,
+        "end": 34.32,
+        "type": "spacing"
+      },
+      {
+        "text": "open,",
+        "start": 34.32,
+        "end": 34.913,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 34.913,
+        "end": 34.955,
+        "type": "spacing"
+      },
+      {
+        "text": "laughing.",
+        "start": 34.955,
+        "end": 35.458,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.458,
+        "end": 35.674,
+        "type": "spacing"
+      },
+      {
+        "text": "And",
+        "start": 35.674,
+        "end": 35.881,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 35.881,
+        "end": 35.914,
+        "type": "spacing"
+      },
+      {
+        "text": "inside,",
+        "start": 35.914,
+        "end": 36.534,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.534,
+        "end": 36.553,
+        "type": "spacing"
+      },
+      {
+        "text": "there's",
+        "start": 36.553,
+        "end": 36.851,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 36.851,
+        "end": 36.872,
+        "type": "spacing"
+      },
+      {
+        "text": "one",
+        "start": 36.872,
+        "end": 37.08,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.08,
+        "end": 37.112,
+        "type": "spacing"
+      },
+      {
+        "text": "photo.",
+        "start": 37.112,
+        "end": 37.568,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 37.568,
+        "end": 37.88,
+        "type": "spacing"
+      },
+      {
+        "text": "Handcuffs.",
+        "start": 37.88,
+        "end": 38.746,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 38.746,
+        "end": 39.27,
+        "type": "spacing"
+      },
+      {
+        "text": "So",
+        "start": 39.27,
+        "end": 39.419,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.419,
+        "end": 39.43,
+        "type": "spacing"
+      },
+      {
+        "text": "he",
+        "start": 39.43,
+        "end": 39.579,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.579,
+        "end": 39.59,
+        "type": "spacing"
+      },
+      {
+        "text": "grabs",
+        "start": 39.59,
+        "end": 39.896,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 39.896,
+        "end": 39.92,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 39.92,
+        "end": 40.059,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.059,
+        "end": 40.07,
+        "type": "spacing"
+      },
+      {
+        "text": "real",
+        "start": 40.07,
+        "end": 40.348,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.348,
+        "end": 40.39,
+        "type": "spacing"
+      },
+      {
+        "text": "cash,",
+        "start": 40.39,
+        "end": 40.92,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 40.92,
+        "end": 41.19,
+        "type": "spacing"
+      },
+      {
+        "text": "jumps",
+        "start": 41.19,
+        "end": 41.521,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.521,
+        "end": 41.54,
+        "type": "spacing"
+      },
+      {
+        "text": "in",
+        "start": 41.54,
+        "end": 41.659,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.659,
+        "end": 41.67,
+        "type": "spacing"
+      },
+      {
+        "text": "his",
+        "start": 41.67,
+        "end": 41.818,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 41.818,
+        "end": 41.83,
+        "type": "spacing"
+      },
+      {
+        "text": "car,",
+        "start": 41.83,
+        "end": 42.279,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.279,
+        "end": 42.47,
+        "type": "spacing"
+      },
+      {
+        "text": "and",
+        "start": 42.47,
+        "end": 42.633,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 42.633,
+        "end": 42.65,
+        "type": "spacing"
+      },
+      {
+        "text": "drives",
+        "start": 42.65,
+        "end": 43.013,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.013,
+        "end": 43.024,
+        "type": "spacing"
+      },
+      {
+        "text": "to",
+        "start": 43.024,
+        "end": 43.147,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.147,
+        "end": 43.15,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 43.15,
+        "end": 43.311,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.311,
+        "end": 43.344,
+        "type": "spacing"
+      },
+      {
+        "text": "station",
+        "start": 43.344,
+        "end": 43.69,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.69,
+        "end": 43.743,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 43.743,
+        "end": 43.951,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 43.951,
+        "end": 43.983,
+        "type": "spacing"
+      },
+      {
+        "text": "fast",
+        "start": 43.983,
+        "end": 44.201,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.201,
+        "end": 44.223,
+        "type": "spacing"
+      },
+      {
+        "text": "as",
+        "start": 44.223,
+        "end": 44.377,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.377,
+        "end": 44.39,
+        "type": "spacing"
+      },
+      {
+        "text": "he",
+        "start": 44.39,
+        "end": 44.537,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.537,
+        "end": 44.55,
+        "type": "spacing"
+      },
+      {
+        "text": "can.",
+        "start": 44.55,
+        "end": 44.983,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 44.983,
+        "end": 45.341,
+        "type": "spacing"
+      },
+      {
+        "text": "Right",
+        "start": 45.341,
+        "end": 45.619,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.619,
+        "end": 45.661,
+        "type": "spacing"
+      },
+      {
+        "text": "past",
+        "start": 45.661,
+        "end": 45.88,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 45.88,
+        "end": 45.901,
+        "type": "spacing"
+      },
+      {
+        "text": "the",
+        "start": 45.901,
+        "end": 46.005,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 46.005,
+        "end": 46.01,
+        "type": "spacing"
+      },
+      {
+        "text": "speed",
+        "start": 46.01,
+        "end": 46.338,
+        "type": "word"
+      },
+      {
+        "text": " ",
+        "start": 46.338,
+        "end": 46.38,
+        "type": "spacing"
+      },
+      {
+        "text": "camera.",
+        "start": 46.38,
+        "end": 46.768,
+        "type": "word"
+      }
+    ],
+    "transcription_id": "d7feb08cf6c35c79bfc8",
+    "audio_duration_secs": 47.139
+  }
+]
