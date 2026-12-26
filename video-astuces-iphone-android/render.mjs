@@ -1,0 +1,10 @@
+// node render.mjs <fond.mp4> <sortie.mp4> [i/n]  → habillage + fond, tranche i sur n
+import { createRequire } from 'module'; import http from 'http'; import fs from 'fs'; import path from 'path'; import { spawn } from 'child_process';
+const { chromium } = createRequire('/opt/node22/lib/node_modules/')('playwright'); const [bg, out, part = '0/1'] = process.argv.slice(2), [i, n] = part.split('/').map(Number), root = import.meta.dirname;
+const mt = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json' }, srv = http.createServer((q, r) => fs.readFile(path.join(root, q.url), (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': mt[path.extname(q.url)] || 'text/plain' }); r.end(b); })).listen(0, '127.0.0.1'); await new Promise(r => srv.on('listening', r));
+const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 300, height: 500 } }); p.on('pageerror', e => { console.error('ERR', e.stack); process.exit(1); });
+await p.goto(`http://127.0.0.1:${srv.address().port}/index.html`); await p.waitForFunction('window.ready', null, { timeout: 60000 }); const N = Math.round((await p.evaluate('window.info')).dur * 30), a = Math.floor(N * i / n), z = Math.floor(N * (i + 1) / n);
+if (!i) fs.writeFileSync(path.join(root, 'audio/sfx_fr.json'), JSON.stringify(await p.evaluate('window.sfx')));
+const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-i', bg, '-f', 'image2pipe', '-c:v', 'png', '-framerate', '30', '-i', '-', '-filter_complex', `[0:v]trim=start_frame=${a}:end_frame=${z},setpts=PTS-STARTPTS[b];[b][1:v]overlay=format=auto:shortest=1,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p`, '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-preset', 'fast', '-crf', '19', '-bf', '0', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+for (let f = a; f < z; f++) if (!ff.stdin.write(Buffer.from(await p.evaluate(t => window.frame(t), f / 30), 'base64'))) await new Promise(r => ff.stdin.once('drain', r));
+ff.stdin.end(); await new Promise(r => ff.on('close', r)); console.log(part, z - a, 'images'); await b.close(); srv.close();
