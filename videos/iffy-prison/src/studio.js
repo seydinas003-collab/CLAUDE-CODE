@@ -1,0 +1,7 @@
+import * as THREE from 'three';import{Engine,W,H}from'./engine.js';import{car}from'./car.js';import{sky,mesh,road,SUN,grass}from'./world.js';import{lights,envFrom}from'./stage.js';import{capture}from'./env.js';import*as A from'./assets.js';
+await Promise.all(['Archivo Black'].map(f=>document.fonts.load('900 20px "'+f+'"')));
+const eng=new Engine(document.getElementById('gl')),s=new THREE.Scene();s.fog=new THREE.FogExp2(0xe2ecf4,.0019);const L=lights(s),K=sky(s);s.environment=envFrom(eng.r);s.environmentIntensity=.42;road(s);const what=location.hash.slice(1)||'car';let o;
+if(what==='car'){o=car(s);o.g.position.set(1.85,0,0);K.update(0,{position:new THREE.Vector3()});L.ext(14);L.sample(3,16,new THREE.Vector3(),SUN);o.setEnv(capture(eng.r,s,[1.85,1.0,0],[o.g]));o.drive(0,.18,.3,0,94);}
+if(what==='tree'){grass(s,5.3,30,-16,16,60,.12,.5,1);A.tree(s,12,0,1.1,3,{fine:1,leaves:16000});A.flowers(s,5.6,20,-10,10,260,3);}
+if(what==='house'){A.house(s,18.6,0);A.flowers(s,5.6,12,-10,10,160,3);grass(s,5.3,12.3,-19,17,90,.12,.46,1);}
+const cam=new THREE.PerspectiveCamera(40,W/H,.03,2000);window.shot=(p,l,f,ext=14,n=14)=>{cam.fov=f;cam.updateProjectionMatrix();cam.position.set(...p);cam.lookAt(...l);L.ext(ext);const F=new THREE.Vector3(...l);eng.render(s,cam,n,(i)=>{K.update(1,cam);L.sample(i,n,F,SUN);},{exposure:1.12,bloom:.42,sat:1.14,lift:[.012,.01,.022],gain:[1.03,1,.97]});};document.title='ready';
