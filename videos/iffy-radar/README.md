@@ -6,4 +6,5 @@ Iffy fabrique un faux radar avec une boite a chaussures et un balai, encaisse le
 - `src/faux.js` : le radar en carton, les liasses, la rampe du sherif, les phares
 - `src/puppet.js` : nouveaux conducteurs `vert` et `mamie`
 - `src/story.js` : mise en scene, `mix.py xx` + `sons.py` : bruitages (aucun son CapCut)
-- `rendu.sh dossier` : rend les trois videos. La version allemande n'a pas de filigrane.
+- `rendu.sh dossier` : rend les trois videos (allemand sans filigrane)
+- Allemand : `video-de.mp4` (avec @iffystix, `filigrane.png` pose par-dessus) et `video-de-sans-filigrane.mp4`
