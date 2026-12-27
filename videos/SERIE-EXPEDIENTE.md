@@ -1,0 +1,21 @@
+# Série @expedientesalvaje : guide de production
+Demande : 3 vidéos par jour, chacune avec un CTA. Espagnol, vrais plans, jamais de 2D, filigrane @expedientesalvaje. Respecter `REGLES-YOUTUBE.md`.
+
+## Animaux déjà faits
+1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès)
+Sans vidéo exploitable sur Pexels : orca, koala.
+
+## Varier vraiment (règle YouTube)
+- Les 3 vidéos du jour ont 3 formes de récit différentes : dossier, interrogatoire, procès, duel, enquête à rebours, faux coupable, témoin, carte du crime, vrai ou faux... Ne pas reprendre une forme utilisée la veille.
+- Ne pas remettre systématiquement « Y ahora, el giro » et « Caso cerrado ».
+- `MUSICA` propre à chaque vidéo (tempo, basses, mélodie, batterie). Durées variées, 45 à 70 s.
+- Apporter un point de vue : humour, question, nuance scientifique. Pas de détresse animale ni de sang.
+- CTA parlé reformulé à chaque fois (question pour les commentaires + « sígueme »), et bouton `CTA=(début, fin, 'SÍGUEME')` dans `planos.py`.
+
+## Étapes
+1. Vérifier les faits (recherche web, sources sérieuses) ; nuancer les estimations ; les noter dans le README.
+2. Clips Pexels : `https://www.pexels.com/download/video/ID/` ; `herramientas/hoja.sh` pour les voir. Ne pas présenter une espèce pour une autre.
+3. Voix Fish Audio a335d470fff248e8890dce6550a2874b, `es`, timestamps ; puis `herramientas/palabras.py`.
+4. Écrire `planos.py`, contrôler avec `herramientas/previa.py`, rendre avec `hipopotamo/src/montaje.py`.
+5. Contrôler durée, volume (-14 LUFS) et planche d'images. Livrer avec titre et description honnêtes, sources comprises.
+6. Mettre à jour la liste ci-dessus, commit et push. Les mp4 ne vont pas dans le dépôt.

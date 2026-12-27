@@ -5,7 +5,10 @@ from PIL import Image,ImageDraw,ImageFont
 H=pathlib.Path(__file__).parent;PR=pathlib.Path(sys.argv[4]).resolve() if len(sys.argv)>4 else H.parent
 sys.path.insert(0,str(PR/'src'))
 from palabras import G
+import planos
 from planos import P,LUZ,COLOR,S,DUR,BOOM,CALMA
+CTA=getattr(planos,'CTA',None) # (inicio, fin, texto) del botón final
+BPM,ROOTS,MEL,BATERIA=getattr(planos,'MUSICA',(104,[40,40,45,47],[0,None,7,6,None,3,None,-2,0,None,3,None,7,None,8,7],((0,5),2))) # música propia de cada vídeo
 CL,OUT=sys.argv[1:3];W,HT,FPS=1080,1920,30
 MARCA=sys.argv[3] if len(sys.argv)>3 else '@expedientesalvaje'
 def dims(f):
@@ -38,6 +41,14 @@ def stamp(s,col,k):
     return im
 def marca():
     im=Image.new('RGBA',(W,70),(0,0,0,0));ImageDraw.Draw(im).text((W/2,35),MARCA,font=F(40),anchor='mm',fill=(255,255,255,185),stroke_width=3,stroke_fill=(0,0,0,150));return im
+def boton(s,k,hecho):
+    im=Image.new('RGBA',(W,300),(0,0,0,0));d=ImageDraw.Draw(im);f=F(78);w=f.getlength(s)/2+150
+    d.rounded_rectangle((W/2-w,75,W/2+w,225),75,fill=(40,40,46,255) if hecho else (232,24,40,255),outline=(255,255,255,255),width=7);x=W/2-w+85
+    if hecho:d.line([(x-28,152),(x-6,176),(x+32,126)],fill=(255,255,255,255),width=14,joint='curve')
+    else:d.rounded_rectangle((x-30,143,x+30,157),5,fill=(255,255,255,255));d.rounded_rectangle((x-7,120,x+7,180),5,fill=(255,255,255,255))
+    d.text((W/2+40,150),s,font=f,anchor='mm',fill=(255,255,255,255))
+    if k!=1:q=im.resize((int(W*k),int(300*k)),Image.LANCZOS);im=Image.new('RGBA',(W,300),(0,0,0,0));im.paste(q,((W-q.width)//2,(300-q.height)//2))
+    return im
 C={}
 def layer(k,f):
     if k not in C:C[k]=yuv(f())
@@ -49,6 +60,8 @@ def layers(t):
             on=max([i for i,w in enumerate(g) if t>=w[1]-.03] or [0]);k=[.82,.93,1][min(2,int((t-g[0][1]+.02)*30))];L.append((1190,layer((j,on,k),lambda:caption(g,on,k))))
     for j,(a,b,s,c,y) in enumerate(S):
         if a<=t<b:k=[1.35,1.18,1.06,.97,1][min(4,int((t-a)*30+.01))];L.append((y-60,layer(('s',j,k),lambda:stamp(s,c,k))))
+    if CTA and CTA[0]<=t<CTA[1]:
+        u=t-CTA[0];h=u>.95;v=u-.95 if h else u;k=[.4,.75,1.04,.98,1][min(4,int(v*30+.01))] if not h else [.88,.94,1][min(2,int(v*30+.01))];L.append((800,layer(('cta',h,k),lambda:boton('SIGUIENDO' if h else CTA[2],k,h))))
     return L
 def audio(out):
     SR=44100;N=int(DUR*SR);m=np.zeros(N+SR*6);x=np.zeros(N+SR*6);rng=np.random.default_rng(7);T=lambda d:np.arange(int(d*SR))/SR;hz=lambda n:440*2**((n-69)/12)
@@ -59,18 +72,19 @@ def audio(out):
     def kick():t=T(.35);return np.sin(2*np.pi*(46*t+7*(1-np.exp(-t*35))))*np.exp(-t*10)
     def snap():t=T(.14);return band(rng.normal(size=len(t)),1200,7000)*np.exp(-t*35)
     def boom():t=T(1.1);return np.sin(2*np.pi*(38*t+9*(1-np.exp(-t*18))))*np.exp(-t*3.6)
-    b=60/104;roots=[40,40,45,47];mel=[0,None,7,6,None,3,None,-2,0,None,3,None,7,None,8,7];i=0
+    b=60/BPM;roots=ROOTS;mel=MEL;i=0
     while i*b/2<DUR-.8:
         t=i*b/2;r=roots[i//16%4];q=any(a<=t<b for a,b in CALMA)
         if i%2==0 or i%8==7:put(m,bass(hz(r+(7 if i%8==6 else 0))),t,.34)
         if mel[i%16] is not None:put(m,pizz(hz(r+24+mel[i%16])),t,.25)
         if not q and t>1.6:
-            if i%8 in(0,5):put(m,kick(),t,.8)
-            if i%4==2:put(m,snap(),t,.4)
+            if i%8 in BATERIA[0]:put(m,kick(),t,.8)
+            if i%4==BATERIA[1]:put(m,snap(),t,.4)
             put(m,snap()[:1500]*np.linspace(1,0,1500),t+(b/6 if i%2 else 0),.07)
         i+=1
     for s in P[1:]:k=T(.28);put(x,band(rng.normal(size=len(k)),500,4000)*np.exp(-((k-.14)/.05)**2),s[0]-.14,.11)
     for j,s in enumerate(S):put(x,boom() if j in BOOM else kick(),s[0],.75);put(x,snap(),s[0],.3)
+    if CTA:put(x,pizz(hz(76)),CTA[0],.35);put(x,pizz(hz(83)),CTA[0]+.95,.4)
     y=np.tanh(m/np.abs(m).max()*1.5)*.45+np.tanh(x*.8)*.5;y=y[:N];y[-SR:]*=np.linspace(1,0,SR);w=wave.open(out,'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(y,-1,1)*32767).astype('<i2').tobytes());w.close()
 if __name__=='__main__':
   with tempfile.TemporaryDirectory() as d:
