@@ -12,3 +12,4 @@ Bearbeitet: Ausschnitt 9:16, Farbe, Tempo, Text. Namensnennung bei CC BY in die 
 - Video 2, 3, 4: „October 2021 California rainstorm - Sonoma - 2021-10-24 - Sarah Stierch 07.ogg“, Missvain, CC BY 4.0 – https://commons.wikimedia.org/wiki/File:October_2021_California_rainstorm_-_Sonoma_-_2021-10-24_-_Sarah_Stierch_07.ogg
 - Video 1, 4: „Two Weeks After Snowfall.webm“, idioterna, CC BY 3.0 – https://commons.wikimedia.org/wiki/File:Two_Weeks_After_Snowfall.webm
 - Video 3, 4: „Kiirtee Autobahn.ogv“, Sillerkiil, CC0 – https://commons.wikimedia.org/wiki/File:Kiirtee_Autobahn.ogv
+- Video 5 (3D): Automodell „Car Concept“, Eric Chadwick / Darmstadt Graphics Group GmbH, CC BY 4.0, bearbeitet – https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept (Ausgangsmodell: Unity Fan, CC0). Alles andere selbst erzeugt.

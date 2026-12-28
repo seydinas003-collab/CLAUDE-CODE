@@ -30,3 +30,14 @@ Fehler eins: der Kaltstart. Minus fünf Grad. Du lässt den Motor im Stand warml
 Fehler zwei: die Reifen. Vier Flächen halten dich auf der Straße. Jede kaum größer als deine Hand. Steck eine Ein-Euro-Münze ins Profil. Siehst du den ganzen goldenen Rand? Dann brauchst du neue Reifen.
 Fehler drei: die Autobahn. Kein Tempolimit. Der Traum von Millionen. Doch die Richtgeschwindigkeit ist hundertdreißig. Fährst du schneller und es kracht, kannst du mithaften. Selbst wenn der andere den Fehler macht.
 Kenn die Regeln. Kenn dein Auto. Und dann: genieß jede Fahrt. Welchen Fehler hast du schon gemacht?
+
+## 5. Duell: 100 gegen 130 (64 Sekunden, 3D)
+Hundert gegen hundertdreißig. Zwei gleiche Autos. Eine Autobahn. Drei Runden. Und in Runde drei kommt eine Zahl, die fast jeder falsch schätzt.
+Runde eins: Zeit. Hundert Kilometer Strecke. Der Schnelle spart knapp vierzehn Minuten. Punkt für hundertdreißig.
+Runde zwei: Reaktion. Stau voraus! Eine Sekunde vergeht, bis dein Fuß bremst. Bei hundert sind das achtundzwanzig Meter. Bei hundertdreißig: sechsunddreißig. Im Blindflug. Punkt für hundert.
+Runde drei: Vollbremsung. Beide reagieren im selben Moment. Auto eins steht. Und Auto zwei? Was schätzt du? Dreißig? Fünfzig? Nein. An genau dieser Stelle fährt es noch rund neunzig.
+Warum? Der Bremsweg wächst im Quadrat. Doppeltes Tempo, vierfacher Bremsweg.
+Deine Rettung heißt Abstand. Halber Tacho. Bei hundertdreißig also fünfundsechzig Meter.
+Vierzehn Minuten schneller da. Oder rechtzeitig stehen. Also: Team hundert oder Team hundertdreißig? Schreib's in die Kommentare. Und folg für mehr Klartext.
+
+Rechnung: 1 s Reaktion, 8 m/s². Anhalteweg 100: 76 m, 130: 118 m. Tempo von Auto 2 nach 76 m: 93 km/h (mit Fahrschul-Faustformel 88 km/h).
