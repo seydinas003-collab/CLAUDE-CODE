@@ -17,6 +17,22 @@ Chiffres lus sur les pages publiques. Pour les chaînes, seuls les ~48 Shorts le
 | Pourquoi on déteste le poisson-lune | Bioloco | 6,3 M | non lu |
 | Requin géant (16 s) | TikTok @curiosidades_varias | 7,4 M | 7,7 % |
 
+## Publications récentes (relevé du 28/12/2026, 01:52 UTC)
+Méthode : flux publics des chaînes (15 dernières publications chacune) avec `herramientas/recientes.py` ; « ×N » = vues par rapport à la médiane de la chaîne.
+
+| Sujet récent | Compte | Âge | Vues | Signal |
+|---|---|---|---|---|
+| Araignée-chenille qui crache de la soie (vidéo longue) | TerraVerde | 13 j | 7,1 M | sous la médiane de la chaîne |
+| Chèvres dans les arbres au Maroc | Natural Habitat Shorts | 3 j | 1,2 M | 11,1 % de likes |
+| À quoi ressembleraient ces animaux sans cou | Curiozoo | 18 j | 917 000 | ×20 |
+| Les fermes d'animaux les plus étranges | Curiozoo | 14 j | 915 000 | ×20 |
+| Animaux sans prédateur naturel | Tigrazo | 48 j | 777 000 | ×8 |
+| 4 chiens qui battraient un jaguar | Curiozoo | 6 j | 362 000 | ×8 |
+| Oiseaux aux nids incroyables | Tigrazo | 33 j | 330 000 | ×3,6 et 13,7 % de likes |
+| Oiseau femelle : « sans maison, pas de couple » | A.animales | 3 j | 83 000 | ×25 |
+
+Tendances : animaux humanisés avec humour, comparaisons « et si... », constructions et comportements étonnants. Les titres vagues (« moments qui vont vous choquer ») ont très peu de likes.
+
 ## Ce qu'on en retient (analyse, pas une règle officielle)
 - Les plus forts taux de likes : UN animal connu + une réputation renversée + humour. C'est notre créneau.
 - Les plus gros volumes : un comportement que tout le monde connaît (dormir, bâiller) vu sous un angle bizarre.
@@ -52,5 +68,9 @@ Chiffres lus sur les pages publiques. Pour les chaînes, seuls les ~48 Shorts le
 | 10 | Poisson-lune | la défense de l'animal le plus détesté | 6,3 M |
 | 11 | Bâillements | pourquoi tu bâilles en regardant | 72 M |
 | 12 | Baleine bleue | la taille racontée avec des objets du quotidien | 9,3 M |
+| 13 | Chèvres grimpeuses | « Esta cabra planta árboles escupiendo » (étude 2017, 74 % du temps de recherche de nourriture en automne) ; Pexels : seulement des photos trouvées, format 18 à 25 s | 1,2 M en 3 j |
+| 14 | Oiseaux architectes | visite immobilière : « piso con vistas, sin ascensor » | 330 000, 13,7 % |
+| 15 | Animal sans prédateur | casting du « jefe final » | 777 000 |
+| 16 | Girafe sans son cou | à quoi sert vraiment ce cou | 917 000 |
 
 Refaire ce relevé une fois par semaine, sans insister si un site bloque.
