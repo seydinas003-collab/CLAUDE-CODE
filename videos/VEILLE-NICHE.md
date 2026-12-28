@@ -56,9 +56,9 @@ Tendances : animaux humanisés avec humour, comparaisons « et si... », constru
 ## Banque d'idées
 | # | Idée | Angle original | Preuve de demande |
 |---|---|---|---|
-| 1 | Comment dorment les animaux | « Uno de estos vigila con medio cerebro » : canard, éléphant (~2 h), cheval | 119 M |
-| 2 | Tortue | « No vive en una casa: la casa es ella » (côtes et colonne soudées) | 14 M |
-| 3 | Paresseux | « Se juega la vida para ir al baño » (une descente par semaine) | 5,5 M |
+| 1 (fait le 28/12) | Comment dorment les animaux | « Uno de estos vigila con medio cerebro » : canard, éléphant (~2 h), cheval | 119 M |
+| 2 (fait le 28/12) | Tortue | « No vive en una casa: la casa es ella » (côtes et colonne soudées) | 14 M |
+| 3 (fait le 28/12) | Paresseux | « Se juega la vida para ir al baño » (une descente par semaine) | 5,5 M |
 | 4 | Chien et feux d'artifice, à publier le 30 ou 31/12 | ce qu'il entend et comment l'aider, sans montrer de détresse | saison |
 | 5 | Le crocodile et son oiseau dentiste | « Te mintieron » : vérifier si la scène a vraiment été documentée | 114 M |
 | 6 | Lapin | procès du plus mignon de la ferme | 17 M |
