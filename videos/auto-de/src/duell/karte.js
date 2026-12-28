@@ -5,6 +5,7 @@ function txt(s,x,y,z,col='#fff',o={}){g.save();g.translate(x,y);g.scale(o.k??1,o
 const box=(x,y,w,h,r,c)=>{g.fillStyle=c;g.beginPath();g.roundRect(x,y,w,h,r);g.fill()};
 function schild(s,x,y,c,o={}){const k=o.k??1,z=o.z||54;g.save();g.translate(cl(x,150,930),y);g.scale(k,k);g.globalAlpha=o.a??1;g.font=`700 ${z}px IB`;g.letterSpacing='-1px';const w=g.measureText(s).width+z*.9,h=z*1.55;g.shadowColor='rgba(0,0,0,.5)';g.shadowBlur=16;box(-w/2,-h/2,w,h,h*.24,'rgba(10,11,15,.9)');g.shadowColor='transparent';g.lineWidth=5;g.strokeStyle=c;g.stroke();g.fillStyle=c;g.beginPath();g.moveTo(-14,h/2+2);g.lineTo(14,h/2+2);g.lineTo(0,h/2+22);g.fill();g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';g.fillText(s,0,3);g.restore()}
 const RUN=[[9.72,11.55,'RUNDE 1','ZEIT'],[17.32,19.25,'RUNDE 2','REAKTION'],[30.47,32.3,'RUNDE 3','VOLLBREMSUNG']];
+const MARKE=!/ohne/.test(location.search); // k.html?ohne = ohne Kontoname
 window.karte=(t,P,CAP)=>{g.clearRect(0,0,W,H);const[c1,c2]=P,A=100/3.6,B=130/3.6,tp=(v,u)=>u<1?v:Math.max(0,v-8*(u-1));
  // dunkler Verlauf oben für Lesbarkeit
  let q=g.createLinearGradient(0,0,0,520);q.addColorStop(0,'rgba(5,6,10,.5)');q.addColorStop(1,'rgba(5,6,10,0)');g.fillStyle=q;g.fillRect(0,0,W,520);
@@ -33,8 +34,8 @@ window.karte=(t,P,CAP)=>{g.clearRect(0,0,W,H);const[c1,c2]=P,A=100/3.6,B=130/3.6
  if(at(43.6,49.05))txt('Rechenbeispiel: trockene Straße, Vollbremsung 8 m/s², 1 s Reaktion',540,1545,29,'#dfe3ea',{ls:0,st:6});
  if(at(50.9,54.45)){txt(t<52.1?'130':'130 : 2 = 65',540,600,120,'#fff',{k:pop(t-50.9)});if(t>53.1)schild('65 m Abstand',540,770,Y,{z:64,k:pop(t-53.1)})}
  if(at(58.5,60.8)){schild('TEAM 100',c1[0],c1[1]-80,R,{k:pop(t-58.54),z:56});if(t>59.55)schild('TEAM 130',c2[0],c2[1]-80,'#fff',{k:pop(t-59.58),z:56})}
- if(t>60.9){txt('@psklartext',540,640,130,'#fff',{k:pop(t-61)});if(t>62.2){const k=pop(t-62.35)*(1+.025*Math.sin(t*8));g.save();g.translate(540,790);g.scale(k,k);box(-210,-58,420,116,58,R);g.restore();txt('Folgen',540,793,66,'#fff',{st:0,k})}}
- else txt('@psklartext',540,1462,46,'#fff',{a:.62,ls:1,st:5});
+ if(t>60.9){if(MARKE)txt('@psklartext',540,640,130,'#fff',{k:pop(t-61)});if(t>62.2){const k=pop(t-62.35)*(1+.025*Math.sin(t*8));g.save();g.translate(540,790);g.scale(k,k);box(-210,-58,420,116,58,R);g.restore();txt('Folgen',540,793,66,'#fff',{st:0,k})}}
+ else if(MARKE)txt('@psklartext',540,1462,46,'#fff',{a:.62,ls:1,st:5});
  // Untertitel
  for(const[a,b,s,h]of CAP)if(t>=a&&t<b)txt(s.toUpperCase(),540,1340,h?124:104,h?Y:'#fff',{k:pop(t-a),mw:880});
  // Blitz
