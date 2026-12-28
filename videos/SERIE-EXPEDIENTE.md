@@ -1,5 +1,5 @@
 # Série @expedientesalvaje : guide de production
-Demande : 3 vidéos par jour, chacune avec un CTA. Espagnol, vrais plans, jamais de 2D, filigrane @expedientesalvaje. Respecter `REGLES-YOUTUBE.md`.
+Demande : 3 vidéos par jour, chacune avec un CTA. Espagnol, vrais plans, jamais de 2D, filigrane @expedientesalvaje. Respecter `REGLES-YOUTUBE.md`. Sujets et recette : `VEILLE-NICHE.md` (prendre d'abord dans la banque d'idées, rayer celles qui sont faites).
 
 ## Animaux déjà faits
 1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès)
@@ -8,9 +8,12 @@ Sans vidéo exploitable sur Pexels : orca, koala.
 ## Varier vraiment (règle YouTube)
 - Les 3 vidéos du jour ont 3 formes de récit différentes : dossier, interrogatoire, procès, duel, enquête à rebours, faux coupable, témoin, carte du crime, vrai ou faux... Ne pas reprendre une forme utilisée la veille.
 - Ne pas remettre systématiquement « Y ahora, el giro » et « Caso cerrado ».
-- `MUSICA` propre à chaque vidéo (tempo, basses, mélodie, batterie). Durées variées, 45 à 70 s.
+- `MUSICA` propre à chaque vidéo (tempo, basses, mélodie, batterie). Durées : 30 à 45 s par défaut, une des trois en 18 à 25 s.
 - Apporter un point de vue : humour, question, nuance scientifique. Pas de détresse animale ni de sang.
 - CTA parlé reformulé à chaque fois (question pour les commentaires + « sígueme »), et bouton `CTA=(début, fin, 'SÍGUEME')` dans `planos.py`.
+
+## Statistiques
+Noter ici ce que l'utilisateur envoie (vues, % ayant choisi de regarder, % regardé, abonnés gagnés) et ajuster les sujets.
 
 ## Étapes
 1. Vérifier les faits (recherche web, sources sérieuses) ; nuancer les estimations ; les noter dans le README.
