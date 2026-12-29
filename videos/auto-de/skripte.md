@@ -41,3 +41,13 @@ Deine Rettung heißt Abstand. Halber Tacho. Bei hundertdreißig also fünfundsec
 Vierzehn Minuten schneller da. Oder rechtzeitig stehen. Also: Team hundert oder Team hundertdreißig? Schreib's in die Kommentare. Und folg für mehr Klartext.
 
 Rechnung: 1 s Reaktion, 8 m/s². Anhalteweg 100: 76 m, 130: 118 m. Tempo von Auto 2 nach 76 m: 93 km/h (mit Fahrschul-Faustformel 88 km/h).
+
+## 6. Dein Führerschein ist bald ungültig (63 Sekunden, reale Aufnahmen)
+Stopp. Hol kurz deinen Führerschein raus. Denn vielleicht ist er bald ungültig. Und du merkst es nicht mal.
+Schau auf die Vorderseite. Feld vier a. Steht da 2002, 2003 oder 2004? Dann läuft deine Karte ab. Am 19. Januar 2027. Das Gemeine: Auf der Karte selbst steht davon nichts.
+Und wenn du es vergisst? Deine Fahrerlaubnis bleibt. Aber bei einer Kontrolle kostet es zehn Euro. Im Ausland kann es richtig Ärger geben. Und beim Mietwagen stehst du vielleicht ohne Auto da.
+Die gute Nachricht: Keine Prüfung. Kein Sehtest. Ausweis, Passfoto, alter Führerschein. Rund 25 Euro. Fertig.
+Zwei Ausnahmen: Vor 1953 geboren? Dann hast du Zeit bis 2033. Und steht bei dir 2005, 2006 oder 2007? Dann bist du ein Jahr später dran.
+Schick das jemandem, der seinen Führerschein seit Jahren nicht angeschaut hat. Und welches Jahr steht bei dir? Schreib's in die Kommentare.
+
+Vor dem 19. Januar 2027 veröffentlichen. Fakten: ADAC, Verbraucherzentrale, Stadt Dresden (Dezember 2026). Gilt für Pkw- und Motorradklassen, nicht für Lkw/Bus.
