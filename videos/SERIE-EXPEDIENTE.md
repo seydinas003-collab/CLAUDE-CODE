@@ -2,7 +2,7 @@
 Demande : 3 vidéos par jour, chacune avec un CTA. Espagnol, vrais plans, jamais de 2D, filigrane @expedientesalvaje. Respecter `REGLES-YOUTUBE.md`. Sujets et recette : `VEILLE-NICHE.md` (prendre d'abord dans la banque d'idées, rayer celles qui sont faites).
 
 ## Animaux déjà faits
-1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès) · 9 sueño : éléphant, girafe, chat, canard (hôtel de nuit) · 10 tortuga (« et si tu étais... ») · 11 perezoso (mission, 20 s)
+1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès) · 9 sueño : éléphant, girafe, chat, canard (hôtel de nuit) · 10 tortuga (« et si tu étais... ») · 11 perezoso (mission, 20 s) · 12 perro (lettre, Nouvel An) · 13 conejo (notice) · 14 panda (entretien d'embauche, 24 s)
 Sans vidéo exploitable sur Pexels : orca, koala.
 
 ## Varier vraiment (règle YouTube)
@@ -15,6 +15,7 @@ Sans vidéo exploitable sur Pexels : orca, koala.
 ## Livraisons
 - 27/12/2026 : medusa, elefante, pingüino
 - 28/12/2026 : sueno, tortuga, perezoso
+- 29/12/2026 : perro, conejo, panda
 
 ## Statistiques
 Noter ici ce que l'utilisateur envoie (vues, % ayant choisi de regarder, % regardé, abonnés gagnés) et ajuster les sujets.

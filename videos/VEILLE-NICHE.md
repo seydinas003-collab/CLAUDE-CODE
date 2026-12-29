@@ -59,10 +59,10 @@ Tendances : animaux humanisés avec humour, comparaisons « et si... », constru
 | 1 (fait le 28/12) | Comment dorment les animaux | « Uno de estos vigila con medio cerebro » : canard, éléphant (~2 h), cheval | 119 M |
 | 2 (fait le 28/12) | Tortue | « No vive en una casa: la casa es ella » (côtes et colonne soudées) | 14 M |
 | 3 (fait le 28/12) | Paresseux | « Se juega la vida para ir al baño » (une descente par semaine) | 5,5 M |
-| 4 | Chien et feux d'artifice, à publier le 30 ou 31/12 | ce qu'il entend et comment l'aider, sans montrer de détresse | saison |
+| 4 (fait le 29/12) | Chien et feux d'artifice, à publier le 30 ou 31/12 | ce qu'il entend et comment l'aider, sans montrer de détresse | saison |
 | 5 | Le crocodile et son oiseau dentiste | « Te mintieron » : vérifier si la scène a vraiment été documentée | 114 M |
-| 6 | Lapin | procès du plus mignon de la ferme | 17 M |
-| 7 | Panda | un ventre de carnivore qui mange du bambou | 5,9 M |
+| 6 (fait le 29/12) | Lapin | procès du plus mignon de la ferme | 17 M |
+| 7 (fait le 29/12) | Panda | un ventre de carnivore qui mange du bambou | 5,9 M |
 | 8 | Coucou | le pire parent élève ses enfants chez les autres | 21 M (format long) |
 | 9 | Fourmis de feu | elles font un radeau avec leurs corps | 27 M |
 | 10 | Poisson-lune | la défense de l'animal le plus détesté | 6,3 M |
