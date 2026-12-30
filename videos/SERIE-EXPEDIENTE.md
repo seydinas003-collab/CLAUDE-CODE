@@ -2,7 +2,7 @@
 Demande : 3 vidéos par jour, chacune avec un CTA. Espagnol, vrais plans, jamais de 2D, filigrane @expedientesalvaje. Respecter `REGLES-YOUTUBE.md`. Sujets et recette : `VEILLE-NICHE.md` (prendre d'abord dans la banque d'idées, rayer celles qui sont faites).
 
 ## Animaux déjà faits
-1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès) · 9 sueño : éléphant, girafe, chat, canard (hôtel de nuit) · 10 tortuga (« et si tu étais... ») · 11 perezoso (mission, 20 s) · 12 perro (lettre, Nouvel An) · 13 conejo (notice) · 14 panda (entretien d'embauche, 24 s)
+1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès) · 9 sueño : éléphant, girafe, chat, canard (hôtel de nuit) · 10 tortuga (« et si tu étais... ») · 11 perezoso (mission, 20 s) · 12 perro (lettre, Nouvel An) · 13 conejo (notice) · 14 panda (entretien d'embauche, 24 s) · 15 bostezo : tigre, lions, chiens (défi, 22 s) · 16 jirafa (service des retours) · 17 nidos : pic, cigogne, mésange, tisserin (visite immobilière)
 Sans vidéo exploitable sur Pexels : orca, koala.
 
 ## Varier vraiment (règle YouTube)
@@ -16,6 +16,7 @@ Sans vidéo exploitable sur Pexels : orca, koala.
 - 27/12/2026 : medusa, elefante, pingüino
 - 28/12/2026 : sueno, tortuga, perezoso
 - 29/12/2026 : perro, conejo, panda
+- 30/12/2026 : bostezo, jirafa, nidos
 
 ## Statistiques
 Noter ici ce que l'utilisateur envoie (vues, % ayant choisi de regarder, % regardé, abonnés gagnés) et ajuster les sujets.
@@ -23,7 +24,7 @@ Noter ici ce que l'utilisateur envoie (vues, % ayant choisi de regarder, % regar
 ## Étapes
 1. Vérifier les faits (recherche web, sources sérieuses) ; nuancer les estimations ; les noter dans le README.
 2. Clips Pexels : `https://www.pexels.com/download/video/ID/` ; `herramientas/hoja.sh` pour les voir. Ne pas présenter une espèce pour une autre.
-3. Voix Fish Audio a335d470fff248e8890dce6550a2874b, `es`, timestamps ; puis `herramientas/palabras.py`.
+3. Voix Fish Audio a335d470fff248e8890dce6550a2874b, `es`, timestamps ; puis `herramientas/palabras.py`. Économiser les crédits (demande du 30/12/2026) : 1 crédit par octet, donc texte relu et définitif avant l'envoi, une seule prise par vidéo, jamais de voix refaite pour un défaut de montage ; après une coupure, regarder l'historique avant de relancer.
 4. Écrire `planos.py`, contrôler avec `herramientas/previa.py`, rendre avec `hipopotamo/src/montaje.py`.
 5. Contrôler durée, volume (-14 LUFS) et planche d'images. Livrer avec titre et description honnêtes, sources comprises.
 6. Mettre à jour la liste ci-dessus, commit et push. Les mp4 ne vont pas dans le dépôt.

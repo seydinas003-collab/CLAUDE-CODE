@@ -66,11 +66,11 @@ Tendances : animaux humanisés avec humour, comparaisons « et si... », constru
 | 8 | Coucou | le pire parent élève ses enfants chez les autres | 21 M (format long) |
 | 9 | Fourmis de feu | elles font un radeau avec leurs corps | 27 M |
 | 10 | Poisson-lune | la défense de l'animal le plus détesté | 6,3 M |
-| 11 | Bâillements | pourquoi tu bâilles en regardant | 72 M |
+| 11 (fait le 30/12) | Bâillements | pourquoi tu bâilles en regardant | 72 M |
 | 12 | Baleine bleue | la taille racontée avec des objets du quotidien | 9,3 M |
 | 13 | Chèvres grimpeuses | « Esta cabra planta árboles escupiendo » (étude 2017, 74 % du temps de recherche de nourriture en automne) ; Pexels : seulement des photos trouvées, format 18 à 25 s | 1,2 M en 3 j |
-| 14 | Oiseaux architectes | visite immobilière : « piso con vistas, sin ascensor » | 330 000, 13,7 % |
+| 14 (fait le 30/12) | Oiseaux architectes | visite immobilière : « piso con vistas, sin ascensor » | 330 000, 13,7 % |
 | 15 | Animal sans prédateur | casting du « jefe final » | 777 000 |
-| 16 | Girafe sans son cou | à quoi sert vraiment ce cou | 917 000 |
+| 16 (fait le 30/12) | Girafe sans son cou | à quoi sert vraiment ce cou | 917 000 |
 
 Refaire ce relevé une fois par semaine, sans insister si un site bloque.
