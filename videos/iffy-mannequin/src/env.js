@@ -1,0 +1,3 @@
+// REFLETS REELS : on photographie le decor a 360 degres depuis l'objet, puis on s'en sert comme reflet
+import * as THREE from 'three';
+export function capture(r,scene,p,hide=[],size=512){const rt=new THREE.WebGLCubeRenderTarget(size,{type:THREE.HalfFloatType,generateMipmaps:true,minFilter:THREE.LinearMipmapLinearFilter}),c=new THREE.CubeCamera(.1,1500,rt);c.position.set(...p);scene.add(c);const v=hide.map(o=>o.visible);hide.forEach(o=>o.visible=false);c.updateMatrixWorld(true);c.update(r,scene);hide.forEach((o,i)=>o.visible=v[i]);scene.remove(c);const g=new THREE.PMREMGenerator(r),t=g.fromCubemap(rt.texture).texture;rt.dispose();return t;}
