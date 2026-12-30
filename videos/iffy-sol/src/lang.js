@@ -1,0 +1,7 @@
+// langue choisie par ?l=en|fr|de : textes ecrits dans le decor
+export const LG=new URLSearchParams(location.search).get('l')||'en';
+const eu=n=>(n<0?'−':'')+Math.abs(n)+' €',us=n=>(n<0?'−':'')+'$'+Math.abs(n);
+export const TX={
+ en:{m:us,mairie:'CITY HALL',jour:'EARNED TODAY',rec:'$1,284,750',merci:'thanks for your shadow',rien:'$0',solde:'BALANCE',pas:'PER YARD',fact:'BILL',cause:'1 yard of shadow',tot:'TOTAL',contrat:'CONTRACT',objet:'ALL SHADOWS',prop:'WINNER',mites:'MOTHS',taxe:'NEW PRICE',bis:['ONE KISS','PER SHADOW'],shops:['CABLES','CAFÉ','BAKERY'],signe:'signed, Grandma',follow:'FOLLOW',ok:'FOLLOWING',grat:'FREE!',vire:'FIRED'},
+ fr:{m:eu,mairie:'MAIRIE',jour:'RECETTES DU JOUR',rec:'1 284 750 €',merci:'merci pour votre ombre',rien:'0 €',solde:'SOLDE',pas:'LE MÈTRE',fact:'FACTURE',cause:"1 mètre d'ombre",tot:'TOTAL',contrat:'CONTRAT',objet:'TOUTES LES OMBRES',prop:'GAGNANT(E)',mites:'MITES',taxe:'NOUVEAU TARIF',bis:['UN BISOU','PAR OMBRE'],shops:['CÂBLES','CAFÉ','BOULANGERIE'],signe:'signé, Mamie',follow:"S'ABONNER",ok:'ABONNÉ',grat:'GRATUIT !',vire:'VIRÉ'},
+ de:{m:eu,mairie:'RATHAUS',jour:'EINNAHMEN HEUTE',rec:'1.284.750 €',merci:'danke für Ihren Schatten',rien:'0 €',solde:'KONTO',pas:'PRO METER',fact:'RECHNUNG',cause:'1 Meter Schatten',tot:'SUMME',contrat:'VERTRAG',objet:'ALLE SCHATTEN',prop:'GEWINNER',mites:'MOTTEN',taxe:'NEUER PREIS',bis:['EIN KUSS','PRO SCHATTEN'],shops:['SEILE','CAFÉ','BÄCKEREI'],signe:'gez. Oma',follow:'FOLGEN',ok:'GEFOLGT',grat:'GRATIS!',vire:'GEFEUERT'}}[LG];TX.ticket='';

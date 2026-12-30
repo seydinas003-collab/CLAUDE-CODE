@@ -1,0 +1,8 @@
+node_modules
+export*/
+F*.png
+sons/cc_*
+audio/*/mix.wav
+node_modules
+__pycache__/
+audio/*/voix.wav
