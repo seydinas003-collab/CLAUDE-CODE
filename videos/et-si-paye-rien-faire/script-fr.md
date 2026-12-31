@@ -1,6 +1,6 @@
 # Et si tu étais payé 10 000 € par jour pour ne rien faire ?
 
-Vidéo longue 16:9, stickman, chaîne Et Si Bizarre (@etsibizarre), version française.
+Vidéo longue 16:9 pour YouTube uniquement, stickman, chaîne Et Si Bizarre (@etsibizarre), version française.
 
 **L'idée de l'histoire :** quand on vend son temps, quelqu'un d'autre s'en sert. Les indices (la chanson, le canoë, la sieste) sont montrés avant l'explication : le spectateur peut deviner.
 
@@ -296,8 +296,6 @@ Légende : **IMAGE** = ce qu'on voit, **SON** = bruitage ou musique. Le reste es
 
 **Description :**
 Un travail où il suffit de rester assis, 10 000 € par jour. Mais pourquoi est-il interdit de chanter, de dormir et d'avoir des idées ? Une histoire originale et animée sur ce que vaut vraiment une heure. Et toi, quelle heure ne vendrais-tu jamais ?
-
-**Deux Shorts à en tirer :** « Pourquoi le ministre chante ma chanson ? » (parties 3 et 4) et « 8 millions pour racheter 80 jours » (partie 7).
 
 ## Contrôle des règles YouTube
 
