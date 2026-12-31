@@ -34,7 +34,7 @@ export function vide(eng,env){const s=new THREE.Scene();s.environment=env;s.envi
  // etiquette de prix geante
  const PX=O.affiche(s,0,2.6,-1.2,3.6,1.35,(c,w,h)=>{c.fillStyle='#ffd23e';c.fillRect(0,0,w,h);c.strokeStyle='#c8283c';c.lineWidth=22;c.strokeRect(26,26,w-52,h-52);fit(c,'10 000 €',w/2,h*.7,300,w*.86,'#c8283c');},{px:1200});mesh(cyl(.02,.02,2.6,8),or,-1.2,1.9,0,PX);mesh(cyl(.02,.02,2.6,8),or,1.2,1.9,0,PX);
  // photo du concert, derriere le prix
- const PH=O.affiche(s,0,1.75,-2.4,2.6,1.9,(c,w,h)=>{c.fillStyle='#8a1428';c.fillRect(0,0,w,h);c.fillStyle='#c98a4a';c.fillRect(0,h*.8,w,h*.2);O.tete(c,'ines',w/2,h*1.12,h/215,{eyes:'happy',mouth:'grin',mo:.5,legs:1});fit(c,'CONCERT 15 h',w/2,h*.13,74,w*.9,'#ffd23e');},{px:900});
+ const PH=O.affiche(s,0,1.75,-2.4,2.6,1.9,(c,w,h)=>{c.fillStyle='#8a1428';c.fillRect(0,0,w,h);c.fillStyle='#c98a4a';c.fillRect(0,h*.8,w,h*.2);O.tete(c,'ines',w/2,h*1.12,h/252,{eyes:'happy',mouth:'grin',mo:.5,legs:1});fit(c,'CONCERT 15 h',w/2,h*.13,74,w*.9,'#ffd23e');},{px:900});
  const sj=O.sableJet(s,260),cf=O.confettis(s,220);
  const o={scene:s,L,exp:1.08,ch,jar,TV,PX,PH,cf,dust(){},reset(){ch.visible=true;jar.visible=false;jar.position.set(1.6,0,.2);jar.scale.setScalar(1.8);TV.forEach(t=>{t.visible=false;t.scale.setScalar(1.05);});fils.forEach(q=>q.visible=false);PX.visible=PH.visible=false;PX.position.set(0,2.6,-1.2);PX.rotation.set(0,0,0);PX.scale.setScalar(1);sj.off();cf.off();},
   ecran(i,k,f){TV[i].visible=k>.01;TV[i].scale.setScalar(1.05*Math.max(.01,k));if(f)TV[i].montre(f.k,f.f);},fil(i,k){const q=fils[i];q.visible=k>0;q.geometry.setDrawRange(0,Math.floor(cl(k)*q.n/3)*3);},
