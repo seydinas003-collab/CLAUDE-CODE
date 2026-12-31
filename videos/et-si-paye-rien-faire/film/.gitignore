@@ -3,3 +3,4 @@ images/
 *.jpg
 *.wav
 segments/
+__pycache__/
