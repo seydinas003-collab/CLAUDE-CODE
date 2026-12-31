@@ -1,6 +1,6 @@
 # Et si tu étais payé 10 000 € par jour pour ne rien faire ?
 
-Vidéo longue 16:9, stickman, chaîne iffystix, version française.
+Vidéo longue 16:9, stickman, chaîne Et Si Bizarre (@etsibizarre), version française.
 
 **L'idée de l'histoire :** quand on vend son temps, quelqu'un d'autre s'en sert. Les indices (la chanson, le canoë, la sieste) sont montrés avant l'explication : le spectateur peut deviner.
 
