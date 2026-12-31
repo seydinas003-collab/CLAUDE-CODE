@@ -1,0 +1,9 @@
+// Extrait des plans (src/p*.js) tout ce qui doit s'entendre : coupes, recadrages, pas, textes qui surgissent
+import fs from'fs';const mots=JSON.parse(fs.readFileSync('audio/mots.json')).mots;const rien=new Proxy(function(){},{get:(t,k)=>k==='width'?100:k===Symbol.toPrimitive?()=>0:rien,apply:()=>rien,set:()=>true});
+const ev=[],vus=new Set(),note=(k,t0,s)=>{const c=k+t0+s;if(!vus.has(c)){vus.add(c);ev.push([k,+t0.toFixed(2),String(s??'')]);}};
+const shots=[];for(let n=1;n<=9;n++){const m=await import(`./src/p${n}.js`);shots.push(...m.build({mots,tete:()=>{}}));}
+shots.sort((a,b)=>a.t0-b.t0);shots.forEach((s,i)=>s.t1=shots[i+1]?.t0??553.3);const pas=[];
+for(const s of shots){ev.push(['plan',s.t0,s.sc+'|'+(s.tr?s.tr[0]:'non')]);s.cam.forEach(k=>k.e==='go'&&ev.push(['go',+k.t.toFixed(2),'']));(s.imp||[]).forEach(t=>ev.push(['choc',t,'']));
+ for(const c of s.ch||[])if(c.run){let ph=0;for(let t=s.t0;t<s.t1;t+=.02){const r=(!c.on||c.on(t))?c.run(t):0;if(r>0){ph+=.02*Math.pow(r,.8)/.42;if(ph>=1){ph-=1;pas.push([+t.toFixed(2),c.who]);}}}}
+ if(s.hud)for(let t=s.t0+.01;t<s.t1;t+=.04){const H={c:rien,at:()=>[0,0],ent:(u,a)=>u>=a?1:0,pose:()=>{},txt:()=>{},prix:(u,a,x)=>u>=a&&note('prix',a,x),pilule:(u,a,x)=>u>=a&&note('pilule',a,x),journal:(u,a,x,y)=>u>=a&&note('journal',a,y),jour:(u,a,x)=>u>=a&&note('jour',a,x),bulle:(u,a,b,x)=>u>=a&&note('bulle',a,x),sms:(u,a,b,x,X,Y,moi)=>u>=a&&note(moi?'smsmoi':'sms',a,x),pensee:(u,a)=>u>=a&&note('pensee',a,''),compte:()=>{},voile:()=>{},rayons:()=>{},bandes:()=>{},bouton:()=>{},croix:()=>{},boite:()=>{},ecr:()=>{},objet:()=>{},tete:()=>{},canoe:()=>{},pop:()=>1};s.hud(t,H);}}
+ev.sort((a,b)=>a[1]-b[1]);fs.writeFileSync('audio/evenements.json',JSON.stringify({ev,pas}));const n={};ev.forEach(e=>n[e[0]]=(n[e[0]]||0)+1);console.log(shots.length,'plans',n,'pas',pas.length);
