@@ -2,7 +2,7 @@
 Demande : 3 vidéos par jour, chacune avec un CTA. Espagnol, vrais plans, jamais de 2D, filigrane @expedientesalvaje. Respecter `REGLES-YOUTUBE.md`. Sujets et recette : `VEILLE-NICHE.md` (prendre d'abord dans la banque d'idées, rayer celles qui sont faites).
 
 ## Animaux déjà faits
-1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès) · 9 sueño : éléphant, girafe, chat, canard (hôtel de nuit) · 10 tortuga (« et si tu étais... ») · 11 perezoso (mission, 20 s) · 12 perro (lettre, Nouvel An) · 13 conejo (notice) · 14 panda (entretien d'embauche, 24 s) · 15 bostezo : tigre, lions, chiens (défi, 22 s) · 16 jirafa (service des retours) · 17 nidos : pic, cigogne, mésange, tisserin (visite immobilière)
+1 hipopótamo · 2 cocodrilo · 3 pulpo · 4 mosquito · 5 gato · 6 medusa (dossier) · 7 elefante (interrogatoire) · 8 pingüino (procès) · 9 sueño : éléphant, girafe, chat, canard (hôtel de nuit) · 10 tortuga (« et si tu étais... ») · 11 perezoso (mission, 20 s) · 12 perro (lettre, Nouvel An) · 13 conejo (notice) · 14 panda (entretien d'embauche, 24 s) · 15 bostezo : tigre, lions, chiens (défi, 22 s) · 16 jirafa (service des retours) · 17 nidos : pic, cigogne, mésange, tisserin (visite immobilière) · 18 dentista : crocodile et oiseau (démenti, 20 s) · 19 casting : tigre, ours polaire, Komodo · 20 barco : fourmis de feu (consignes à bord)
 Sans vidéo exploitable sur Pexels : orca, koala.
 
 ## Varier vraiment (règle YouTube)
@@ -17,6 +17,7 @@ Sans vidéo exploitable sur Pexels : orca, koala.
 - 28/12/2026 : sueno, tortuga, perezoso
 - 29/12/2026 : perro, conejo, panda
 - 30/12/2026 : bostezo, jirafa, nidos
+- 31/12/2026 : dentista, casting, barco
 
 ## Statistiques
 Noter ici ce que l'utilisateur envoie (vues, % ayant choisi de regarder, % regardé, abonnés gagnés) et ajuster les sujets.
