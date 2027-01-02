@@ -67,7 +67,7 @@ Tendances : animaux humanisés avec humour, comparaisons « et si... », constru
 | 9 (fait le 31/12) | Fourmis de feu | elles font un radeau avec leurs corps | 27 M |
 | 10 | Poisson-lune | la défense de l'animal le plus détesté | 6,3 M |
 | 11 (fait le 30/12) | Bâillements | pourquoi tu bâilles en regardant | 72 M |
-| 12 | Baleine bleue | la taille racontée avec des objets du quotidien | 9,3 M |
+| 12 (fait le 02/01, baleine à bosse) | Baleine bleue | la taille racontée avec des objets du quotidien | 9,3 M |
 | 13 | Chèvres grimpeuses | « Esta cabra planta árboles escupiendo » (étude 2017, 74 % du temps de recherche de nourriture en automne) ; Pexels : seulement des photos trouvées, format 18 à 25 s | 1,2 M en 3 j |
 | 14 (fait le 30/12) | Oiseaux architectes | visite immobilière : « piso con vistas, sin ascensor » | 330 000, 13,7 % |
 | 15 (fait le 31/12) | Animal sans prédateur | casting du « jefe final » | 777 000 |
